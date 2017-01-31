@@ -58,6 +58,7 @@
 <br />
 <h2 id="godot">Godot Environment</h2>
 <h3 id="whatIsGodot">What is</h3>
+![Godot logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoGodot.png)
 >    Godot is a 2D and 3D cross-platform open source MIT licensed game engine developed by Godot Engine community and used internally by several companies in Latin America before being open-sourced and released to the public. The development environment runs on Windows, OS X and Linux (both 32 and 64 bit) and can create games targeting PC, console, mobile and web platforms.​​​
 
 >    Godot also has its own built-in physics engine for both 2D and 3D aspects of the engine, supporting collision detection, rigid body, static body, characters, vehicles, ray casts and joints.
