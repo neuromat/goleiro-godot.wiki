@@ -4,8 +4,8 @@
 
 *   [Goalkeeper Game](#goalkeeper)
     *   [Philosophy](#philosophy)
-    *   [Inline HTML](#html)
-    *   [Automatic Escaping for Special Characters](#autoescape)
+
+*   [Documentation](https://github.com/neuromat/goleiro-godot/wiki/Documentation)
 
 *   [Godot Environment](#godot)
     *   [What is](#whatIsGodot)
