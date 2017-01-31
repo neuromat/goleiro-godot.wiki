@@ -13,7 +13,9 @@
     *   [Official site](#siteGodot)
 
 
-
+<br />
+<br />
+<br />
 <h2 id="neuroMat">NeuroMat</h2>
 <h3 id="whatIsNeuroMat">What is</h3>
 
@@ -32,7 +34,9 @@
 >    http://neuromat.numec.prp.usp.br/
 
 
-
+<br />
+<br />
+<br />
 <h2 id="goalkeeper">Goalkeeper Game</h2>
 <h3 id="philosophy">Philosophy</h3>
 
@@ -49,7 +53,9 @@
 * Results
 
 
-
+<br />
+<br />
+<br />
 <h2 id="godot">Godot Environment</h2>
 <h3 id="whatIsGodot">What is</h3>
 >    Godot is a 2D and 3D cross-platform open source MIT licensed game engine developed by Godot Engine community and used internally by several companies in Latin America before being open-sourced and released to the public. The development environment runs on Windows, OS X and Linux (both 32 and 64 bit) and can create games targeting PC, console, mobile and web platforms.​​​
