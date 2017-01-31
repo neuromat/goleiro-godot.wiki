@@ -1,20 +1,9 @@
 *   [NeuroMat](#neuroMat)
     *   [What is](#whatIsNeuroMat)
+    *   [Goalkeeper Game](#goalkeeper)
     *   [Official site](#siteNeuroMat)
 
-*   [Goalkeeper Game](#goalkeeper)
-    *   [Philosophy](#philosophy)
 
-*   [Documentation](https://github.com/neuromat/goleiro-godot/wiki/Documentation)
-
-*   [Godot Environment](#godot)
-    *   [What is](#whatIsGodot)
-    *   [Language](#lang)
-    *   [Official site](#siteGodot)
-
-
-<br />
-<br />
 <br />
 <h2 id="neuroMat">NeuroMat</h2>
 <h3 id="whatIsNeuroMat">What is</h3>
@@ -28,11 +17,6 @@
 >    The RIDC NeuroMat has an interdisciplinary team, bringing together researchers in mathematics, computer science, statistics, neuroscience, biology, physics and communication, among other disciplines.
 
 >    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
-
-<h3 id="siteNeuroMat">Official site</h3>
-
->    http://neuromat.numec.prp.usp.br/
-
 
 <br />
 <br />
@@ -48,9 +32,9 @@
 
 >    "The main problem is to obtain relevant information on the functional brain in a voluntary and noninvasive way in order to test and validate models of brain functioning," said Gubitoso.
 
-### Files
-* Configuration
-* Results
+<h3 id="siteNeuroMat">Official site</h3>
+
+>    http://neuromat.numec.prp.usp.br/
 
 
 
