@@ -1,6 +1,6 @@
 The MIT License (MIT)
 <br /><b>
-Copyright (c) 2013-2017
+Copyright (c) 2013-2017<br />
 "Goalkeeper Game" by Research, Innovation and Dissemination Center for Neuromathematics (RIDC NeuroMat)
 </b><br />
 
