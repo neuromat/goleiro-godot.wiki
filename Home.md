@@ -25,6 +25,10 @@
 
 >    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
 
+<h3 id="siteNeuroMat">Official site</h3>
+
+>    http://neuromat.numec.prp.usp.br/
+
 ### Games
 * Jogo do Goleiro
 
