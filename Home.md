@@ -15,6 +15,16 @@
 <h2 id="neuroMat">NeuroMat</h2>
 <h3 id="whatIsNeuroMat">What is</h3>
 
+>    The Research, Innovation and Dissemination Center for Neuromathematics (RIDC NeuroMat) is a center of mathematics whose mission is to develop the new mathematics needed to construct a Theory of the Brain accounting for the experimental data gathered by neuroscience research.
+
+>    Mathematician Antonio Galves coordinates the center.
+
+>    Hosted by the University of São Paulo, the RIDC NeuroMat was established in 2013, with support from the São Paulo Research Foundation (FAPESP), grant 2013/07699-0.
+
+>    The RIDC NeuroMat has an interdisciplinary team, bringing together researchers in mathematics, computer science, statistics, neuroscience, biology, physics and communication, among other disciplines.
+
+>    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
+
 ### Games
 * Jogo do Goleiro
 
