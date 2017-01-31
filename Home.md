@@ -18,7 +18,7 @@
 <br />
 <h2 id="neuroMat">NeuroMat</h2>
 <h3 id="whatIsNeuroMat">What is</h3>
-![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuroMat.jpg.png)
+![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuromat.jpg)
 >    The Research, Innovation and Dissemination Center for Neuromathematics (RIDC NeuroMat) is a center of mathematics whose mission is to develop the new mathematics needed to construct a Theory of the Brain accounting for the experimental data gathered by neuroscience research.
 
 >    Mathematician Antonio Galves coordinates the center.
