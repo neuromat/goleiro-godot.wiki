@@ -1,13 +1,8 @@
-*   [NeuroMat](#neuroMat)
-    *   [What is](#whatIsNeuroMat)
-    *   [Goalkeeper Game](#goalkeeper)
-    *   [Official site](#siteNeuroMat)
-
-
 <br />
 <h2 id="neuroMat">NeuroMat</h2>
 <h3 id="whatIsNeuroMat">What is</h3>
 ![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuromat.jpg)
+
 >    The Research, Innovation and Dissemination Center for Neuromathematics (RIDC NeuroMat) is a center of mathematics whose mission is to develop the new mathematics needed to construct a Theory of the Brain accounting for the experimental data gathered by neuroscience research.
 
 >    Mathematician Antonio Galves coordinates the center.
@@ -19,8 +14,6 @@
 >    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
 
 <br />
-<br />
-<br />
 <h2 id="goalkeeper">Goalkeeper Game</h2>
 <h3 id="philosophy">Philosophy</h3>
 ![logoGoalkeeperLevel3](https://github.com/neuromat/goleiro-godot/blob/master/images/logoJGfase3.png)
@@ -31,6 +24,7 @@
 >    The NeuroMat "Goalkeeper Game" is at the same time a computer game and an ambitious transdisciplinary research project. In the three-level computer game, an individual takes up the role of a goalkeeper that faces a penalty taker who is ready to shoot. As the game evolves, the expectation is that the individual will be able to make sense of the strategy of the penalty taker and have a high rate of success in thwarting scores. Marco Gubitoso, a NeuroMat researcher and professor at USP Institute of Mathematics and Statistics, explains that the game is a result of the "statistical brain" hypothesis, ie the brain acts as a statistical machine learning to recognize patterns. The Goalkeeper Game collects some of the player data mistakes and then try to make some predictions. In addition, the game serves as an additional tool for diagnosing deficiencies related to attention and concentration.
 
 >    "The main problem is to obtain relevant information on the functional brain in a voluntary and noninvasive way in order to test and validate models of brain functioning," said Gubitoso.
+
 
 <h3 id="siteNeuroMat">Official site</h3>
 
