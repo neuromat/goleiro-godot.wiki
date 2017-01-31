@@ -24,7 +24,7 @@
 
 >    "The main problem is to obtain relevant information on the functional brain in a voluntary and noninvasive way in order to test and validate models of brain functioning," said Gubitoso.
 
-
+<br />
 <h3 id="siteNeuroMat">Official site</h3>
 
 >    http://neuromat.numec.prp.usp.br/
