@@ -1,8 +1,8 @@
 
 <h2 id="godot">Godot Engine</h2>
-* [What is](#whatIsGodot)
-* [Language](#lang)
-* [Official site](#sitegodot)
+* [What is](Godot#whatIsGodot)
+* [Language](Godot#lang)
+* [Official site](Godot#siteGodot)
 <br />
 <br />
 <h3 id="whatIsGodot">What is</h3>
@@ -20,6 +20,6 @@
 >    Godot games are created either in C++ or by using its own scripting language called GDScript, a high level, dynamically typed programming language similar to Python and optimized for Godot's scene-based architecture.
 
 <br />
-<h3 id="sitegodot">Official site</h3>
+<h3 id="siteGodot">Official site</h3>
 
 >    https://godotengine.org/
