@@ -1,6 +1,10 @@
 <ul id="ProjectSubmenu">
   <li><a href="https://github.com/neuromat/goleiro-godot/wiki" title="NeuroMat">Home</a></li>
   <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation" title="Documentation">Documentation</a>  </li>
+      * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#tutorial" title="Tutorial">Tutorial</a>
+      <br />
+      * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#configuration" title="Configuration">Configuration 
+      * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#results" title="Results">Results 
   <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Development" title="Development">Development</a></li>
       * <a href="https://github.com/neuromat/goleiro-godot/wiki/GDscript" title="GDscript">GDscript</a>
       <br />
