@@ -1,6 +1,6 @@
 * [Tutorial](#tutorial)
 * [Configuration files](#configuration_files)
-* [Result files](#result_files)
+* [Result files](#results)
 <br />
 
 ##      
@@ -13,7 +13,7 @@
 ##      
 
 
-## Configuration files    
+## Configuration files
 <br />
 
 ##      
