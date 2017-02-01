@@ -1,5 +1,5 @@
 
-<h2 id="godot">Godot Engine</h2>
+## Godot Engine
 ![Godot logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoGodot.png)
 <br />
 
@@ -8,7 +8,7 @@
 * [Official site](#site)
 <br />
 <br />
-<hr />
+##
 
 ### What is
 
