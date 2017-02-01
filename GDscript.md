@@ -22,7 +22,7 @@ For example:
        level.append(dict)
        print(level)
 ```
-On each loop, print `level` command shows up the correct value, but `level` contains the same value in all previous positions and, at the end, all positions will show the values from the last dictionary, because we are appending a reference to the data.
+On each loop, print `level` shows up the correct value, but `level` contains also the same value in all previous positions and, at the end, all positions will show the values from the last dictionary, because we are appending a reference to the data.
 
 To avoid this, it is necessary to create a new dictionary and them, `level` will point to this new reference:
 ```
