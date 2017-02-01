@@ -1,8 +1,8 @@
 
 <h2 id="godot">Godot Engine</h2>
-1. [What is](#whatIsGodot)
-2. [Language](#lang)
-3. [Official site](#siteGodot)
+* [What is](#whatIsGodot)
+* [Language](#lang)
+* [Official site](#siteGodot)
 <br />
 <br />
 <h3 id="whatIsGodot">What is</h3>
