@@ -1,5 +1,3 @@
-<br />
-## GDscript
 ### Conversions
 ```
     str(something)
