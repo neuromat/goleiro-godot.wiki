@@ -17,7 +17,6 @@
 
 <br />
 ### Language
-<h3 id="#lang">Language</h3>
 
 >    Godot games are created either in C++ or by using its own scripting language called GDScript, a high level, dynamically typed programming language similar to Python and optimized for Godot's scene-based architecture.
 
