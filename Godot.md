@@ -3,9 +3,9 @@
 ![Godot logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoGodot.png)
 <br />
 
-* [What is](#what_is)
+* [What is](#what-is)
 * [Language](#language)
-* [Official site](#site)
+* [Godot site](#godot-site)
 <br />
 
 ##      
@@ -24,6 +24,6 @@
 >    Godot games are created either in C++ or by using its own scripting language called GDScript, a high level, dynamically typed programming language similar to Python and optimized for Godot's scene-based architecture.
 
 <br />
-### Site
+### Godot site
 
 >    https://godotengine.org/
