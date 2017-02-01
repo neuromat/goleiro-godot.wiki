@@ -19,24 +19,29 @@ Most of time, sound are stereo with a high sampling rate such as 96khz. In fact,
 ##          
 
 ## Importing dynamic fonts
-The "catch" is load the .ttf/.otf directly, without any import.
+The "catch" is load the .ttf/.otf directly, without any import.<br />
 Steps from igorskuhar  at https://github.com/godotengine/godot/issues/7260
 
 1. Add the .otf/.ttf font file to the project resources using Finder (Mac) / Explorer (Windows).
 2. Select your Label node.
 3. Inside Inspector scroll down to Control > Custom fonts > Font and select "New DynamicFont".
-
-[//]: # ![NewDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png)
-<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png" width="200">
-
 4. Click the arrow on the right to open DynamicFont properties.
 5. Click the Font dropdown menu (it says `<null>`) and select "Load".
-
-[//]: # ![LoadDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png)
-<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png" width="200">
-
 6. In "Open a File" popup, select your font file from the project resources (the rest of the filesystem is not available at this point).
 7. Voila! Your .otf/.ttf font should render in the scene.
+
+| New Dynamic Font | Load Dynamic Font |
+| ================ | ================= |
+| <!--- ![NewDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png) --> | 
+<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png" width="200"> | 
+| <!--- ![LoadDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png) --> | 
+<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png" width="200"> |
+
+<br />
+
+| New Dynamic Font | Load Dynamic Font |
+| ================ | ================= |
+| <img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png" width="200"> | <img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png" width="200"> |
 
 ##          
 <br />
