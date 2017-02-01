@@ -1,5 +1,6 @@
 <ul id="ProjectSubmenu">
-  <li><a href="https://github.com/neuromat/goleiro-godot/wiki" title="NeuroMat">Home</a></li>
+  <li><a href="https://github.com/neuromat/goleiro-godot/wiki" title="NeuroMat"><b>Home</b></a></li>
+  <br />
   <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation" title="Documentation">Documentation</a>  </li>
       * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#tutorial" title="Tutorial">Tutorial</a>
       <br />
