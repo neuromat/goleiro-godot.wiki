@@ -24,23 +24,17 @@ Steps from igorskuhar  at https://github.com/godotengine/godot/issues/7260
 
 1. Add the .otf/.ttf font file to the project resources using Finder (Mac) / Explorer (Windows).
 2. Select your Label node.
-3. Inside Inspector scroll down to Control > Custom fonts > Font and select "New DynamicFont".
+3. Inside Inspector scroll down to Control > Custom fonts > Font and select "New DynamicFont" (see image below).
 4. Click the arrow on the right to open DynamicFont properties.
-5. Click the Font dropdown menu (it says `<null>`) and select "Load".
+5. Click the Font dropdown menu (it says `<null>`) and select "Load" (see image below).
 6. In "Open a File" popup, select your font file from the project resources (the rest of the filesystem is not available at this point).
 7. Voila! Your .otf/.ttf font should render in the scene.
 
-| New Dynamic Font | Load Dynamic Font |
-| ================ | ================= |
-| <!--- ![NewDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png) --> | 
-<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png" width="200"> | 
-| <!--- ![LoadDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png) --> | 
-<img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png" width="200"> |
-
-<br />
+<!--- ![NewDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png) -->
+<!--- ![LoadDynamicFont](https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png) -->
 
 | New Dynamic Font | Load Dynamic Font |
-| ================ | ================= |
+| --- | --- |
 | <img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-1.png" width="200"> | <img src="https://github.com/neuromat/goleiro-godot/blob/master/images/wiki-dynamicFont-2.png" width="200"> |
 
 ##          
