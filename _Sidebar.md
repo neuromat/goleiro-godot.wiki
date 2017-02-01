@@ -1,12 +1,11 @@
-<ul id="ProjectSubmenu">
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki" title="NeuroMat"><b>Home</b></a></li>
 <br />
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation" title="Documentation"><b>Documentation</b></a>  </li>
 * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#tutorial" title="Tutorial">Tutorial</a>
 <br />
-* <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#configuration" title="Configuration">Configuration
+* <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#configuration-files" title="Configuration">Configuration files
 <br />
-* <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#results" title="Results">Results 
+* <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#result-files" title="Result Files">Result Files
 <br />
 <br />
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Development" title="Development"><b>Development</b></a></li>
@@ -18,4 +17,3 @@
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki/License" title="License"><b>License</b></a></li>
 <br />
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Godot" title="Godot Engine"><b>Godot Engine</b></a></li>
-</ul>
