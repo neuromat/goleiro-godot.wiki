@@ -31,7 +31,8 @@ To avoid this, it is necessary to create a new dictionary and them, `level` will
     file.open(path, file.READ)
     text = file.get_as_text()
 
-    # when you do something like level.append(info), you aren't making a copy of the data,
+    # when you do something like level.append(info), 
+    # you aren't making a copy of the data,
     # you are simply appending a reference to the data.
     var dict = {}
 
@@ -61,7 +62,3 @@ Doing
 will sort tmpPhases and phases because you are simply appending a reference to the data.
 
 ##      
-
-<br />
-## Godot Environment
-### Tips
