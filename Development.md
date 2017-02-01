@@ -1,13 +1,17 @@
-* [GDscript](#gdscript)
+#### [<b>GDscript</b>](GDscript#gdscript)
+  * [Conversions](#conversions)
   <br />
   * [Dictionaries and arrays are passed by reference](#dictionaries_and_arrays_are_passed_by_reference)
   <br />
   * [How to duplicate an array](#how_to_duplicate_an_array)
   <br />
-* [Godot Environment](#godot)
+
+
+#### [<b>Godot Environment</b>](#godot)
   <br />
 
 ##      
+      
 
 <br />
 ## GDscript
