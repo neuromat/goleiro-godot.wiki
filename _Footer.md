@@ -1,5 +1,5 @@
 
-NeuroMat Contact
+NeuroMat: Research, Innovation and Dissemination Center for Neuromathematics
 
 Address: 1010 Matão Street - Cidade Universitária - São Paulo - SP - Brasil. 05508-090
 Phone: 55 11 3091-1717
