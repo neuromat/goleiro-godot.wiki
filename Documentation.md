@@ -1,5 +1,5 @@
 * [Tutorial](#tutorial)
-* [Configuration files](#configuration_files)
+* [Configuration files](#configuration)
 * [Result files](#results)
 <br />
 
@@ -13,12 +13,12 @@
 ##      
 
 
-## Configuration files
+## Configuration
 <br />
 
 ##      
 
-## Result files
+## Results
 <br />
 
 ##      
