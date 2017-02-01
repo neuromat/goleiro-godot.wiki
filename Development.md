@@ -10,7 +10,7 @@
 #### [<b>Godot Environment</b>](GodotEnv#godot)
   * [Using sound](GodotEnv#using-sound)
   <br />
-  * [Importing fonts](GodotEnv#importing-fonts)
+  * [Importing dynamic fonts](GodotEnv#importing-dynamic-fonts)
   <br />
 
 ##      
