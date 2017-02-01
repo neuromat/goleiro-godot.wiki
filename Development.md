@@ -7,7 +7,10 @@
   <br />
 
 
-#### [<b>Godot Environment</b>](#godot)
+#### [<b>Godot Environment</b>](GodotEnv#godot)
+  * [Using sound](GodotEnv#using-sound)
+  <br />
+  * [Importing fonts](GodotEnv#importing-fonts)
   <br />
 
 ##      
