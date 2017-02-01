@@ -5,8 +5,6 @@
 ##      
 
 <br />
-## Tutorial
-
 ## GDscript
 ### Tips
 
