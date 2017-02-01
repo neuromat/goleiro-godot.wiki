@@ -3,8 +3,8 @@
 ![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuromat.jpg)
 <br />
 
-* [What is](#what_is)
-* [Goalkeeper game](#goalkeeper)
+* [What is](#what-is)
+* [Goalkeeper game](#goalkeeper-game)
 * [Official site](#site)
 <br />
 
@@ -23,7 +23,7 @@
 >    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
 
 <br />
-### Goalkeeper
+### Goalkeeper game
 
 ![logoGoalkeeperLevel3](https://github.com/neuromat/goleiro-godot/blob/master/images/logoJGfase3.png)
 
