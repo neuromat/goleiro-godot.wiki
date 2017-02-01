@@ -5,3 +5,4 @@ Address: 1010 Matão Street - Cidade Universitária - São Paulo - SP - Brasil. 
 Phone: 55 11 3091-1717
 General contact email: neuromat@numec.prp.usp.br
 Media inquiries email: comunicacao@numec.prp.usp.br
+[Youtube](https://www.youtube.com/user/neuromathematics) | [Facebook](https://www.facebook.com/neuromathematics)
