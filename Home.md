@@ -5,7 +5,7 @@
 
 * [What is](#what-is)
 * [Goalkeeper game](#goalkeeper-game)
-* [NeuroMat site](#site)
+* [NeuroMat site](#neuromat-site)
 <br />
 
 ##      
@@ -36,7 +36,7 @@
 >    "The main problem is to obtain relevant information on the functional brain in a voluntary and noninvasive way in order to test and validate models of brain functioning," said Gubitoso.
 
 <br />
-## Site
+## NeuroMat Site
 
 >    http://neuromat.numec.prp.usp.br/
 
