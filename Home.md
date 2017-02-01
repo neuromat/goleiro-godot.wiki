@@ -1,5 +1,5 @@
 <br />
-### NeuroMat
+## NeuroMat
 ![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuromat.jpg)
 <br />
 
@@ -10,7 +10,7 @@
 
 ##      
 
-## What is
+### What is
 
 >    The Research, Innovation and Dissemination Center for Neuromathematics (RIDC NeuroMat) is a center of mathematics whose mission is to develop the new mathematics needed to construct a Theory of the Brain accounting for the experimental data gathered by neuroscience research.
 
@@ -23,7 +23,8 @@
 >    RIDC NeuroMat leads a worldwide university network, with ramifications that sprawl to several high-level research institutions in Brazil, Latin America, the United States and Europe. Most research output has had co-authors from more than one country, thus contributing to put NeuroMat at the center of a blossoming international scientific cooperation around Neuromathematics.
 
 <br />
-## Goalkeeper Game
+### Goalkeeper
+
 ![logoGoalkeeperLevel3](https://github.com/neuromat/goleiro-godot/blob/master/images/logoJGfase3.png)
 
 >    The Goalkeeper Game is a computer game being developed by the NeuroMat team since June 2015, associated to the experimental protocol being developed with plasticity in brachial plexus avulsion. In this game, brain signatures are evaluated through the performance of the participant in guessing the next direction chosen by the penalty-taker. The system records the sequence of guesses of the player, who must identify the context tree model used by a virtual penalty-taker.
