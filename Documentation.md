@@ -1,5 +1,3 @@
-<br />
-
 * [Tutorial](#tutorial)
 * [Configuration files](#configuration_files)
 * [Result files](#result_files)
