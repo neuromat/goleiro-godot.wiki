@@ -5,7 +5,7 @@
 
 * [What is](#what-is)
 * [Goalkeeper game](#goalkeeper-game)
-* [Official site](#site)
+* [NeuroMat site](#site)
 <br />
 
 ##      
