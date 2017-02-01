@@ -8,10 +8,12 @@
 
 >    Main developer Juan Linietsky stated in a presentation that the name Godot is related to Samuel Beckett's play Waiting for Godot, as it represents the never-ending wish of adding new features in the engine, which would get it closer to an exhaustive product, but never will.​
 
+<br />
 <h3 id="lang">Language</h3>
 
 >    Godot games are created either in C++ or by using its own scripting language called GDScript, a high level, dynamically typed programming language similar to Python and optimized for Godot's scene-based architecture.
 
+<br />
 <h3 id="siteGodot">Official site</h3>
 
 >    https://godotengine.org/
