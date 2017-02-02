@@ -14,11 +14,74 @@
 
 
 ## Configuration Files
-<br />
+  <ul>
+  * Teams
+  * Specification for each team
+```
+    {"id":"grupo1-v2",
+     "limitPlays":"40",
+     "choices":"3",
+     "depth":"2",
+     "limitValue":"80",
+     "readSequ":"false",
+     "sequ":"2210221200102210221200102212001022102210",
+     "states":[
+        { "path": "00", "probEvent0":  "0", "probEvent1": "1"},
+        { "path": "10", "probEvent0":  "0", "probEvent1": "0"},
+        { "path": "20", "probEvent0":  "1", "probEvent1": "0"},
+        { "path":  "1", "probEvent0": ".7", "probEvent1": "0"},
+        { "path": "02", "probEvent0":  "0", "probEvent1": "0"},
+        { "path": "12", "probEvent0":  "1", "probEvent1": "0"},
+        { "path": "22", "probEvent0":  "0", "probEvent1": "1"}
+        ],
+     "bmSequ": "012",
+     "bmLimitPlays": "5",
+     "bmReadSequ": "false",
+     "bmMinHits": "2", 
+     "mdSequ":"0021",
+     "mdLimitPlays": "4", 
+     "mdReadSequ": "false"
+    }
+```
+  </ul>
 
 ##      
 
 ## Result Files
-<br />
+  <ul>
+  * File name
+Plays_JG_grupo1-v1_HP-HP_170130_182828_440.csv
+  <br />
+
+  * Content
+  <br />
+```
+    game,_JG_
+    playId,grupo1-v1
+    playerAlias,josiperez,HP-HP_170130_182828_440
+    totalPlays,12
+    totalCorrect,12
+    successRate,1
+    gameMode, readSequence
+    status, OK
+    waitedResult,optionChosen,correct,movementTime,decisionTime
+    2,2,True,1.816672,1.816672
+    0,0,True,2.562738,2.562738
+    1,1,True,2.951607,2.951607
+    2,2,True,2.858088,2.858088
+    0,0,True,2.598892,2.598892
+    1,1,True,2.883987,2.883987
+    2,2,True,3.268978,3.268978
+    0,0,True,2.706853,2.706853
+    1,1,True,3.256875,3.256875
+    2,2,True,5.432883,5.432883
+    0,0,True,3.179348,3.179348
+    1,1,True,2.786004,2.786004
+ ```
+
+  * Where they are
+  <br />
+
+  </ul>
 
 ##      
