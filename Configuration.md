@@ -1,9 +1,12 @@
-## Configuration Files
-  * [**Where they are**](#where-they-are)
-  * [**Teams**](#teams)
-  * [**Specification for each team**](#specification-for-each-team)
+## [Configuration Files](#configuration-files)
+  * [Where they are](#where-they-are)
+  <br />
+  * [Teams](#teams)
+  <br />
+  * [Specification for each team](#specification-for-each-team)
+  <br />
 
-##          
+##        
 ## Where they are
 <br />
 ## Teams
