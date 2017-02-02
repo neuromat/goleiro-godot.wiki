@@ -1,17 +1,25 @@
-* [Game tutorial](#game-tutorial)
-
-* [Configuration files](#configuration-files)
-  * [Where they are](#where-they-are)
-  * [Teams](#teams)
-  * [Specification for each team](#specification-for-each-team)
-  
-* [Result files](#result-files)
-  * [**Where they are**](#where-they-are)
-  * [**File name**](#file-name)
-  * [**Content**](#content)
+### [Game tutorial](#game-tutorial)
 <br />
 
-##      
+### [Configuration files](#configuration-files)
+  * [Where they are](#where-they-are)
+  <br />
+  * [Teams](#teams)
+  <br />
+  * [Specification for each team](#specification-for-each-team)
+  <br />
+
+### [Result files](#result-files)
+  * [Where they are](#where-they-are)
+  <br />
+  * [File name](#file-name)
+  <br />
+  * [Content](#content)
+  <br />
+
+##    
+
+   
 
 <br />
 ## Game tutorial
