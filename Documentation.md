@@ -14,10 +14,17 @@
 
 
 ## Configuration Files
-  <ul>
-  * Where they are
-  * Teams
-  * Specification for each team
+  * [**Where they are**](#where-they-are)
+  * [**Teams**](#teams)
+  * [**Specification for each team**](#specification-for-each-team)
+
+##          
+## Where they are
+<br />
+## Teams
+<br />
+## Specification for each team
+<br />
 Each file has a JSON format and should be constructed considering all rules of this format.
 <br>
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
@@ -78,7 +85,6 @@ An example of file specification:
     }
 ```
 
-  </ul>
 
 ##      
 
