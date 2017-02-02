@@ -1,5 +1,4 @@
 ### [Game tutorial](#game-tutorial)
-<br />
 
 ### [Configuration files](#configuration-files)
   * [Where they are](#where-they-are)
