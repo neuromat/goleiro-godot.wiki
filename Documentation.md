@@ -1,12 +1,17 @@
-* [Tutorial](#tutorial)
+* [Tutorial](#game-tutorial)
+
 * [Configuration files](#configuration-files)
+  * [Where they are](#where-they-are)
+  * [Teams](#teams)
+  * [Specification for each team](#specification-for-each-team)
+  
 * [Result files](#result-files)
 <br />
 
 ##      
 
 <br />
-## Tutorial
+## Game tutorial
 
 <br />
 
