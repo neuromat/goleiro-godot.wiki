@@ -1,3 +1,12 @@
+### [GDscript](#GDscript)
+  * [Conversions](#conversions)
+  <br />
+  * [Dictionaries and arrays are passed by reference](#dictionaries-and-arrays-are-passed-by-reference)
+  <br />
+  * [How to duplicate an array](#how-to-duplicate-an-array)
+  <br />
+
+##         
 ### Conversions
 ```
     str(something)
