@@ -1,5 +1,5 @@
 <br />
-## NeuroMat
+## NeuroMat and the Goalkeeper game
 ![NeuroMat logo](https://github.com/neuromat/goleiro-godot/blob/master/images/logoNeuromat.jpg)
 <br />
 
