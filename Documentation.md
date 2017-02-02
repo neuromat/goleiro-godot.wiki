@@ -43,15 +43,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**limitValue**| Obsolet | Goalkeeper |
 |**readSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option, considering the proportion declared on the tree, when the context points to a probabilistic direction. | Goalkeeper |
 |**sequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence.<br /><br />It is recommended that this sequence follow the tree definition. | Goalkeeper |
-|**states**|[|  Goalkeeper,<br />Warming-up with or without time,<br />Memory Game |
-|{ path|00, probEvent0| 0, probEvent1|1}|
-|{ path|10, probEvent0| 0, probEvent1|0}|
-|{ path|20, probEvent0| 1, probEvent1|0}|
-|{ path| 1, probEvent0|.7, probEvent1|0}|
-|{ path|02, probEvent0| 0, probEvent1|0}|
-|{ path|12, probEvent0| 1, probEvent1|0}|
-|{ path|22, probEvent0| 0, probEvent1|1}|
-|]|
+|**tree**|Tree's description: context, Probability of the batter to direct the ball to the left, to the center or to the right.|  Goalkeeper,<br />Warming-up with or without time,<br />Memory Game |
 |**bmLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Warming-up with or without time |
 |**bmReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option - considering the proportion declared on the tree, when the context points to a probabilistic direction. | Warming-up with or without time |
 |**bmSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Warming-up with or without time |
