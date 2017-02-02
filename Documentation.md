@@ -1,4 +1,4 @@
-* [Tutorial](#game-tutorial)
+* [Game tutorial](#game-tutorial)
 
 * [Configuration files](#configuration-files)
   * [Where they are](#where-they-are)
@@ -6,6 +6,9 @@
   * [Specification for each team](#specification-for-each-team)
   
 * [Result files](#result-files)
+  * [**Where they are**](#where-they-are)
+  * [**File name**](#file-name)
+  * [**Content**](#content)
 <br />
 
 ##      
@@ -88,9 +91,16 @@ An example of file specification:
 ##      
 
 ## Result Files
-  <ul>
-  * Where they are
-  * File name
+  * [**Where they are**](#where-they-are)
+  * [**File name**](#file-name)
+  * [**Content**](#content)
+  
+##                
+## Where they are
+<br />
+
+##          
+## File name
 <br />
 The name is composed in a manner to avoid duplicates:
 <br /><b>
@@ -113,7 +123,8 @@ An name example:<br />
 Plays_JG_grupo1-v1_HP-HP_170130_182828_440.csv
   <br />
 
-  * Content
+##        
+## Content
 <br />
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
@@ -142,7 +153,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | 0 | 0 | True | 3.179348 | 3.179348 |
 | 1 | 1 | True | 2.786004 | 2.786004 |
 
-An example of file specification:
+An example of result file content:
 
 ```
     game,_JG_
@@ -169,7 +180,5 @@ An example of file specification:
  ```
 
   <br />
-
-  </ul>
 
 ##      
