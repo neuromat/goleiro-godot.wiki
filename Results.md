@@ -13,9 +13,10 @@
 ##          
 ## File name
 <br />
-The name is composed in a manner to avoid duplicates and lost results:
+The name is composed in a manner to avoid duplicates and lost results. The general format is:
 <br /><b>
 Plays_ \<gameAbbrev\> _ \<gameID\> _ \<localMachineName\> _ \<YYMMDD\> _ \<HHMMSS\> _ \<randomNumber\>.csv<br /></b>
+<br />
 where:<br />
 
 | **Subset** | Meaning |
@@ -30,9 +31,9 @@ where:<br />
 | **.csv** | Suffix for "Comma Separated Values" - a format in plain text to store data in a file, where fields are separated by commas and each line is a record. This format was choosen to permit its reading using spreadsheet software or to facilitate the data manipulation by scripts. |
 
 <br />
-An name example:<br />
-Plays_JG_grupo1-v1_HP-HP_170130_182828_440.csv
-  <br />
+A real name example:<br />
+Plays_JG_grupo1-v1_NOTE-HP_170130_182828_440.csv
+<br />
 
 ##        
 ## Content
@@ -47,22 +48,15 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **totalPlays** | Parameter `limitPlays` from the configuration file. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`. |
 | **successRate** | Percentage of hit between the number of hits and the total number of plays. |
-| **gameMode** | Method chosen by the experimenter to select the batter directions.<br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence | All |
-| **status** | Inform how the game had finish.<br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted | All |
-
-| waitedResult | optionChosen | correct | movementTime | decisionTime |
-| 2 | 2 | True | 1.816672 | 1.816672 |
-| 0 | 0 | True | 2.562738 | 2.562738 |
-| 1 | 1 | True | 2.951607 | 2.951607 |
-| 2 | 2 | True | 2.858088 | 2.858088 |
-| 0 | 0 | True | 2.598892 | 2.598892 |
-| 1 | 1 | True | 2.883987 | 2.883987 |
-| 2 | 2 | True | 3.268978 | 3.268978 |
-| 0 | 0 | True | 2.706853 | 2.706853 |
-| 1 | 1 | True | 3.256875 | 3.256875 |
-| 2 | 2 | True | 5.432883 | 5.432883 |
-| 0 | 0 | True | 3.179348 | 3.179348 |
-| 1 | 1 | True | 2.786004 | 2.786004 |
+| **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence | All |
+| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted | All |
+| ----- | ----- | ----- |
+| The subsequent fields<br /> are showed in one record,<br />representing each play |
+| **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
+| **optionChosen** |What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
+| **correct** | It is a redundancy to permit a rapid visualization of hits and errors - true or false.| All |
+| **movementTime** | Time since the player is invited to play until he effectively plays. | All |
+| **decisionTime** | Time when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. In other cases, the decision and movement time are equivalent. | All |
 
 An example of result file content:
 
