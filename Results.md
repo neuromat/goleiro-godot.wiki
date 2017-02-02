@@ -13,7 +13,7 @@
 ##          
 ## File name
 <br />
-The name is composed in a manner to avoid duplicates:
+The name is composed in a manner to avoid duplicates and lost results:
 <br /><b>
 Plays_ \<gameAbbrev\> _ \<gameID\> _ \<localMachineName\> _ \<YYMMDD\> _ \<HHMMSS\> _ \<randomNumber\>.csv<br /></b>
 where:<br />
