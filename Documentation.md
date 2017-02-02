@@ -15,15 +15,15 @@
 
 ## Configuration Files
   <ul>
-  ### * Where they are
+  * Where they are
   * Teams
   * Specification for each team
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
 |**id**|Name that identifies the characteristics of the game phase; if one parameter it is changed after to start an experiment its better to create a new team with a new id to avoid to compare different situations at the same experiment. | Goalkeeper |
-|**limitPlays**|40| Goalkeeper |
-|**choices**|3| Goalkeeper |
+|**limitPlays**| Number of plays to complete the game phase. | Goalkeeper |
+|**choices**| Number of choices that the player has playing the game; for now the game is prepared to accept three choices: to defend the goal at left, center and at right. | Goalkeeper |
 |**depth**|2| Goalkeeper |
 |**limitValue**|80| Goalkeeper |
 |**readSequ**|false| Goalkeeper |
