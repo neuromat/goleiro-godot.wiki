@@ -4,7 +4,7 @@
 <li><a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation" title="Documentation"><b>Documentation</b></a>  </li>
 * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#tutorial" title="Tutorial">Game tutorial</a>
 <br />
-* <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#configuration-files" title="Configuration">Configuration files</a>
+* <a href="https://github.com/neuromat/goleiro-godot/wiki/Configuration#configuration-files" title="Configuration">Configuration files</a>
 <br />
 * <a href="https://github.com/neuromat/goleiro-godot/wiki/Documentation#result-files" title="Result Files">Result files</a>
 <br />
