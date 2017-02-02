@@ -22,12 +22,12 @@
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
 |**id**|Name that identifies the characteristics of the game phase; if one parameter it is changed after to start an experiment its better to create a new team with a new id to avoid to compare different situations at the same experiment. | Goalkeeper |
-|**limitPlays**| Number of plays to complete the game phase. | Goalkeeper |
+|**limitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Goalkeeper |
 |**choices**| Number of choices that the player has playing the game; for now the game is prepared to accept three choices: to defend the goal at left, center and at right. | Goalkeeper |
-|**depth**|2| Goalkeeper |
-|**limitValue**|80| Goalkeeper |
-|**readSequ**|false| Goalkeeper |
-|**sequ**|2210221200102210221200102212001022102210| Goalkeeper |
+|**depth**| Corresponds to the tree height: the number of connections in the largest path between the root and a node | Goalkeeper |
+|**limitValue**| Obsolet | Goalkeeper |
+|**readSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option, considering the proportion declared on the tree, when the context points to a probabilistic direction. | Goalkeeper |
+|**sequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Goalkeeper |
 |**states**|[|  Goalkeeper |
 |{ path|00, probEvent0| 0, probEvent1|1}|
 |{ path|10, probEvent0| 0, probEvent1|0}|
