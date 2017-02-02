@@ -18,6 +18,9 @@
   * Where they are
   * Teams
   * Specification for each team
+Each file has a JSON format and should be constructed considering all rules of this format.
+<br>
+Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
@@ -27,7 +30,7 @@
 |**depth**| Corresponds to the tree height: the number of connections in the largest path between the root and a node | Goalkeeper |
 |**limitValue**| Obsolet | Goalkeeper |
 |**readSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option, considering the proportion declared on the tree, when the context points to a probabilistic direction. | Goalkeeper |
-|**sequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Goalkeeper |
+|**sequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence.<br /><br />It is recommended that this sequence follow the tree definition. | Goalkeeper |
 |**states**|[|  Goalkeeper<br />Warming-up with or without time<br />Memory Game |
 |{ path|00, probEvent0| 0, probEvent1|1}|
 |{ path|10, probEvent0| 0, probEvent1|0}|
@@ -40,7 +43,7 @@
 |**bmLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Warming-up with or without time |
 |**bmReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option - considering the proportion declared on the tree, when the context points to a probabilistic direction. | Warming-up with or without time |
 |**bmSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Warming-up with or without time |
-|**bmMinHits**| | Warming-up with or without time |
+|**bmMinHits**| Indicates that the game do not should to stop while a minimum number of success be reached; the player should to hit at least `bmMinHits` to finish the phase. `bmMinHits` could be zero. | Warming-up with or without time |
 |**mdLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Memory Game |
 |**mdReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option - considering the proportion declared on the tree, when the context points to a probabilistic direction. | Memory Game |
 |**mdSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Memory Game |
