@@ -15,8 +15,38 @@
 
 ## Configuration Files
   <ul>
+  ### * Where they are
   * Teams
   * Specification for each team
+
+| **Parameter** | Meaning | Game |
+| --------- | ------- | ---- |
+|**id**|Name that identifies the characteristics of the game phase; if one parameter it is changed after to start an experiment its better to create a new team with a new id to avoid to compare different situations at the same experiment. | Goalkeeper |
+|**limitPlays**|40| Goalkeeper |
+|**choices**|3| Goalkeeper |
+|**depth**|2| Goalkeeper |
+|**limitValue**|80| Goalkeeper |
+|**readSequ**|false| Goalkeeper |
+|**sequ**|2210221200102210221200102212001022102210| Goalkeeper |
+|**states**|[|  Goalkeeper |
+|{ path|00, probEvent0| 0, probEvent1|1}|
+|{ path|10, probEvent0| 0, probEvent1|0}|
+|{ path|20, probEvent0| 1, probEvent1|0}|
+|{ path| 1, probEvent0|.7, probEvent1|0}|
+|{ path|02, probEvent0| 0, probEvent1|0}|
+|{ path|12, probEvent0| 1, probEvent1|0}|
+|{ path|22, probEvent0| 0, probEvent1|1}|
+|]|
+|**bmSequ**|012| Warming-up with or without time |
+|**bmLimitPlays**|5| Warming-up with or without time |
+|**bmReadSequ**|false| Warming-up with or without time |
+|**bmMinHits**|2 | Warming-up with or without time |
+|**mdSequ**|0021| Memory Game |
+|**mdLimitPlays**|4 | Memory Game |
+|**mdReadSequ**|false| Memory Game |
+
+An example of file specification:
+
 ```
     {"id":"grupo1-v2",
      "limitPlays":"40",
@@ -43,13 +73,16 @@
      "mdReadSequ": "false"
     }
 ```
+
   </ul>
 
 ##      
 
 ## Result Files
   <ul>
+  * Where they are
   * File name
+<br>
 Plays_JG_grupo1-v1_HP-HP_170130_182828_440.csv
   <br />
 
@@ -79,7 +112,6 @@ Plays_JG_grupo1-v1_HP-HP_170130_182828_440.csv
     1,1,True,2.786004,2.786004
  ```
 
-  * Where they are
   <br />
 
   </ul>
