@@ -27,7 +27,7 @@ where:<br />
 | **\<YYMMDD\>_** | Date when the player finished the game phase. |
 | **\<HHMMSS\>_** | Time when the player finished the game phase.|
 | **\<randomNumber\>_** | A random number between 0 and 999 inclusive, with 3 positions. |
-| **.csv** | Suffix for "Comma Separated Values" - a format in plain text to store data in a file, where fields are separated by commas and each line is a record. This format was choosen to permit its reading using spreadsheet software or facilitate the data manipulation by scripts. |
+| **.csv** | Suffix for "Comma Separated Values" - a format in plain text to store data in a file, where fields are separated by commas and each line is a record. This format was choosen to permit its reading using spreadsheet software or to facilitate the data manipulation by scripts. |
 
 <br />
 An name example:<br />
