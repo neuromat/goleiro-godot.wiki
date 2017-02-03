@@ -8,7 +8,8 @@
 
 ##        
 ## Where they are
-<br />
+They are at `user://`  and, for security reasons at `user://resultsBk`.  
+If there is Internet connection, the generated files are sended from `user://` to a server and then moved to `user://sendedFiles`. If temporarily there is no Internet connection, the files in `user://` will be moved to the server in the next application call.
 
 ##          
 ## File name
