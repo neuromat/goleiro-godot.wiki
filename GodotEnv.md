@@ -1,6 +1,8 @@
 ## [Godot Environment](#godot)
   * [Data directories](#data-directories)
   <br />
+  * [Cache file](#cache-file)
+  <br />
   * [Using sound](#using-sound)
   <br />
   * [Importing dynamic fonts](#importing-dynamic-fonts)
@@ -8,22 +10,31 @@
 
 
 ##      
-
 ## Data directories
-Godot only accepts unix style path separators (/), even in Windows.<br /><br />
-There are two main references:<br />
-**Project base path** (read-only): res://<br />
-**User base path** (read-write): user://<br /><br />
+Godot only accepts unix style path separators (/), even in Windows. There are two main references:<br />
 
-In GDscript we can refer to:<br />
+| **Base** | **Type** | **Reference** |
+| :------- | :------- | :------- |
+| **Project path** | read-only | res:// |
+| **User path** | read-write | user:// |
+
+For example, in GDscript we can refer to:<br />
 user://image.png or<br />
 user://images/image.png<br />
 
 and the complete path is given for:
 
+| **OS** | Absolute path |
+| :----- | :----- |
+| Windows | %APPDATA%/Godot/app_userdata/Project Name |
+| GNU/Linux | $HOME/.godot/app_userdata/Project Name |
+
+##            
+## Cache file
+Godot uses a hidden file called ”.fscache” at the root of the project. On it, it caches project files and is used to quickly know when one is modified. **Make sure to not commit this file to git or svn, as it contains local information and might confuse another editor instance in another computer**.
+
 
 ##      
-
 ## Using Sound
 Use Import > Audio sample menu. You will get a window that let you define the file you want to import, the path you want to store the new resource and also the options applied to the import process. If you want to provide the sound with a script, just attach a script to the node and add this :
 ```
@@ -42,8 +53,9 @@ and then set it with your player’s  `set_stream()` method before playing it:
 
 Use `.wav` to avoid compress/decompress.
 Most of time, sound are stereo with a high sampling rate such as 96khz. In fact, using 44khz mono will drastically reduce size file memory efforts. Generally, for most use cases, the difference won’t be audible to users.
-##          
 
+
+##          
 ## Importing dynamic fonts
 The "catch" is load the .ttf/.otf directly, without any import.<br />
 Steps from igorskuhar  at https://github.com/godotengine/godot/issues/7260
