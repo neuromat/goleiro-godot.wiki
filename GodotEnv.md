@@ -1,11 +1,28 @@
 ## [Godot Environment](#godot)
+  * [Data directories](#data-directories)
+  <br />
   * [Using sound](#using-sound)
   <br />
   * [Importing dynamic fonts](#importing-dynamic-fonts)
   <br />
 
+
 ##      
 
+## Data directories
+Godot only accepts unix style path separators (/), even in Windows.<br /><br />
+There are two main references:<br />
+**Project base path** (read-only): res://<br />
+**User base path** (read-write): user://<br /><br />
+
+In GDscript we can refer to:<br />
+user://image.png or<br />
+user://images/image.png<br />
+
+and the complete path is given for:
+
+
+##      
 
 ## Using Sound
 Use Import > Audio sample menu. You will get a window that let you define the file you want to import, the path you want to store the new resource and also the options applied to the import process. If you want to provide the sound with a script, just attach a script to the node and add this :
