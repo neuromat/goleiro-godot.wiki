@@ -17,12 +17,15 @@ If there is Internet connection, the generated files are sended from `user://` t
 The first configuration files are the directories located at `user://packets/`.  
 Each directory correspond to a team, named in a convenient way by the institution experimenter's sttaff - for example: Araguaia, Bar Sem Lona, Corinthians. It is permitted to create until nine teams! Each one with until 30 characters.   
 
-This directories are represented in the application by dynamic buttons showed up in the "Team Selection" - the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes in this files will only be recognized in the next start. 
+This directories are represented in the application by dynamic buttons showed up in the "Team Selection": the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes when the application is running will only be recognized in the next start. 
 
 ##                
 ## Specification for each team
-Inside each directory team, there are configuration files, one for each phase game
-Each file should has a JSON (JavaScript Object Notation) format and to be constructed considering all rules of this format (see http://www.json.org/).
+Inside each directory team, there are configuration files, one for each phase game.
+Each file should has a JSON (JavaScript Object Notation) format and to be constructed considering all rules of this format (see http://www.json.org/).  
+
+The file names are defined by the user - for example: confFile01, confFile02, confFile03.  
+Files in this directory, with no JSON format are ignored.
 <br>
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
