@@ -1,10 +1,25 @@
 ## [GDscript](#GDscript)
+  * [Data directories](#data-directories)
+  <br />
   * [Conversions](#conversions)
   <br />
   * [Dictionaries and arrays are passed by reference](#dictionaries-and-arrays-are-passed-by-reference)
   <br />
   * [How to duplicate an array](#how-to-duplicate-an-array)
   <br />
+
+##         
+### Data directories
+It is possible to do reference to a relative current directory path, or an absolute path:
+```
+    # open user directory 
+    var dir = Directory.new()
+    # ask for a relative directory path
+    if  dir.open( "user://images" ) == OK:
+        # return the absolute directory path of user data path(user://)
+        print("datadir por OS ", OS.get_data_dir())
+
+```
 
 ##         
 ### Conversions
@@ -16,8 +31,6 @@
 ```
 
 ##      
-
-
 ### Dictionaries and arrays are passed by reference
 For example:
 ```
@@ -52,8 +65,6 @@ To avoid this, it is necessary to create a new dictionary and them, `level` will
 ```
 
 ##      
-
-
 ### How to duplicate an array
 `   var array2 = [] + array1`
 
