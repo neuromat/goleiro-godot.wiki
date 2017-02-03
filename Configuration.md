@@ -22,7 +22,7 @@ This directories are represented in the application by dynamic buttons showed up
 ##                
 ## Specification for each team
 Inside each directory team, there are configuration files, one for each phase game
-Each file has a JSON format and should be constructed considering all rules of this format.
+Each file should has a JSON (JavaScript Object Notation) format and to be constructed considering all rules of this format (see http://www.json.org/).
 <br>
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
