@@ -9,6 +9,10 @@
 ##        
 ## Where they are
 <br />
+They are at `user://`  and, for security reasons at `user://resultsBk`.  
+If there is Internet connection, the generated files are sended from `user://` to a server and moved to
+
+
 ## Teams
 <br />
 ## Specification for each team
