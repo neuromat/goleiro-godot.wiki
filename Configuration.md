@@ -10,13 +10,21 @@
 ## Where they are
 <br />
 They are at `user://`  and, for security reasons at `user://resultsBk`.  
-If there is Internet connection, the generated files are sended from `user://` to a server and moved to
+If there is Internet connection, the generated files are sended from `user://` to a server and then moved to `user://sendedFiles`. If temporarily there is no Internet connection, the files in `user://` will be moved to the server in the next application call.
 
 
+##               
 ## Teams
 <br />
+The first configuration files are the directories located at `user://packets/`.  
+Each directory correspond to a team, named in a convenient way by the institution experimenter's sttaff - for example: Araguaia, Bar Sem Lona, Corinthians. It is permitted to create until nine teams! Each one with until 30 characters.   
+
+This directories are represented in the application by dynamic buttons showed up in the "Team Selection" - the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes in this files only will be recognized in the next start. 
+
+
 ## Specification for each team
 <br />
+Inside each directory team, there are configuration files, one for each phase game
 Each file has a JSON format and should be constructed considering all rules of this format.
 <br>
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
