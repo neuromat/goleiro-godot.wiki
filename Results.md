@@ -41,10 +41,18 @@ Below, a table listing all possible parameters, his meaning and the games where 
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
-| **game** |Abbreviation to identify the game played:<br />_JG_ for Goalkeeper | All |
+| **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration. | All |
+| **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
+| **phase** | Indicates the game phase; games with just one phase, or the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
+| **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed.| All |
+| **relaxTime** || All |
+| **playerMachine** || All |
+| **YYMMDD** || All |
+| **HHMMSS** || All |
+| **random** || All |
 | **playerAlias** | Nickname informed by the player and, in another cell, localMachineName_date_time_randomNumber contained in the file name associated with this result. <br />For example:<br />clair de lune NOTE-HP_170130_182828_440 | All |
-| **totalPlays** | Parameter `limitPlays` from the configuration file. | All |
+| **playLimit** | Parameter `limitPlays` from the configuration file. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`. |
 | **successRate** | Percentage of hit between the number of hits and the total number of plays. |
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence | All |
@@ -60,27 +68,19 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content:
 
 ```
-    game,_JG_
-    playId,grupo1-v1
-    playerAlias,josiperez,HP-HP_170130_182828_440
-    totalPlays,12
-    totalCorrect,12
-    successRate,1
-    gameMode, readSequence
-    status, OK
-    waitedResult,optionChosen,correct,movementTime,decisionTime
-    2,2,True,1.816672,1.816672
-    0,0,True,2.562738,2.562738
-    1,1,True,2.951607,2.951607
-    2,2,True,2.858088,2.858088
-    0,0,True,2.598892,2.598892
-    1,1,True,2.883987,2.883987
-    2,2,True,3.268978,3.268978
-    0,0,True,2.706853,2.706853
-    1,1,True,3.256875,3.256875
-    2,2,True,5.432883,5.432883
-    0,0,True,3.179348,3.179348
-    1,1,True,2.786004,2.786004
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,1,0,n,2,false,34.57645
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,2,1,n,2,false,3.9953
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,3,2,n,2,TRUE,0.5890045
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,4,0,n,0,TRUE,0.6146393
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,5,1,n,1,TRUE,0.8483734
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,6,2,n,2,TRUE,3.173767
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,7,0,n,0,TRUE,0.569458
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,8,1,n,1,TRUE,1.867004
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,9,2,n,2,TRUE,1.04541
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,10,0,n,0,TRUE,0.9842377
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,11,1,n,1,TRUE,0.9562531
+Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,12,2,n,2,TRUE,0.4927826
  ```
 
   <br />
