@@ -1,10 +1,8 @@
 ## [Result Files](#result-files)
   * [Where they are](#where-they-are)
-  <br />
   * [File name](#file-name)
-  <br />
   * [Content](#content)
-  <br />
+    
 
 ##        
 ## Where they are
@@ -13,12 +11,13 @@ If there is Internet connection, the generated files are sended from `user://` t
 
 ##          
 ## File name
-<br />
 The name is composed in a manner to avoid duplicates and lost results. The general format is:
-<br /><b>
-Plays_ \<gameAbbrev\> _ \<gameID\> _ \<localMachineName\> _ \<YYMMDD\> _ \<HHMMSS\> _ \<randomNumber\>.csv<br /></b>
-<br />
-where:<br />
+   
+
+**Plays_ \<gameAbbrev\> _ \<gameID\> _ \<localMachineName\> _ \<YYMMDD\> _ \<HHMMSS\> _ \<randomNumber\>.csv**
+    
+where:
+    
 
 | **Subset** | Meaning |
 | ---------- | ------- |
@@ -38,7 +37,6 @@ Plays_JG_grupo1-v1_NOTE-HP_170130_182828_440.csv
 
 ##        
 ## Content
-<br />
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
 | **Parameter** | Meaning | Game |
