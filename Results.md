@@ -36,7 +36,10 @@ Plays_JG_grupo1-v1_NOTE-HP_170130_182828_440.csv
 
 ##        
 ## Content
-Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
+Each results file begins with a header. Only the Memory Game has two headers: one that shows a header for the first part of the game (memorization step) and another for the second part (third phase of Goalkeeper game).
+
+Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:
+    
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
@@ -46,23 +49,27 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **phase** | Indicates the game phase; games with just one phase, or the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
 | **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
-| **playerMachine** || All |
-| **YYMMDD** || All |
-| **HHMMSS** || All |
-| **random** || All |
+| **playerMachine** | Name of a local machine where the player is playing. | All |
+| **YYMMDD** | Year, month and day when the player finished the game phase. | All |
+| **HHMMSS** | Hour, minute and seconds when the player finished the game phase. | All |
+| **random** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
 | **playerAlias** | Nickname informed by the player and, in another cell, localMachineName_date_time_randomNumber contained in the file name associated with this result. <br />For example:<br />clair de lune NOTE-HP_170130_182828_440 | All |
-| **playLimit** | Parameter `limitPlays` from the configuration file. | All |
-| **totalCorrect** | Hits reached by the player until the limit `limitPlays`. |
-| **successRate** | Percentage of hit between the number of hits and the total number of plays. |
-| **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence | All |
-| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted | All |
-| ----- | ----- | ----- |
-| The subsequent fields<br /> are showed in one record,<br />representing each play |
+| **limitPlays** | Parameter `limitPlays` from the configuration file. | All |
+| **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
+| **successRate** | Percentage of hits between the 10 last plays. | All |
+| **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence by the application. | All |
+| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button.| All |
+| **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
+| **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
 | **optionChosen** | What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **correct** | It is a redundancy to permit a rapid preview of hits and errors - TRUE or false, in a different case to facilitate the visualization.| All |
 | **movementTime** | Time, in seconds, since the player is invited to play until he effectively plays. For example, since the direction images appear until the player decide for one of them. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | All |
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
+| --- | --- | --- |
+| **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
+| **timeUntilAnyKey** | Time, in seconds, since the panel "strike any key to continue" until the player, or the experimenter, click a key.| Memory Game |
+| **timeUntilShowAgain** | Time, in seconds, since the screen after "any key to continue" appear (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again", to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
 
 An example of result file content:
 
@@ -82,6 +89,21 @@ Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,rea
 Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,12,2,n,2,TRUE,0.4927826
  ```
 
-  <br />
+Another example, for the Memory Game results:
+
+```
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,try,timeUntilAnyKey,timeUntilShowAgain
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,1,7.990772,10.86316
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,2,20.6462,12.39337
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,3,5.382034,2.004227
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,1,2,n,2,TRUE,3.612953
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,2,2,n,2,TRUE,0.6633911
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,3,1,n,1,TRUE,1.03437
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,4,0,n,0,TRUE,1.000122
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,5,2,n,2,TRUE,0.9014359
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,6,2,n,2,TRUE,0.4537964
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,7,1,n,1,TRUE,3.512337
+```
 
 ##      
