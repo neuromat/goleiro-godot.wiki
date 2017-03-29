@@ -52,9 +52,9 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**scoreboard**| Accepted values are `true` or `false`; `true` implies to the application to display the counter; if `false` the game will not show the score.| Goalkeeper, Warming-up with or without time, Memory Game |
 |**playsToRelax**| Indicates the number of plays when the application should give a break; the propose of this parameter is to give a relax time for the player when the number of plays is high enough to tire the gamer and/or the researcher. This parameter can be changed for each game phase - if zero, the game do not stop. | Goalkeeper, Warming-up without time, Memory Game |
 |**zeroPhaseJG**| Accepted values are `true` or `false`; `true` indicates to the application to execute the phase zero for the Goalkeeper Game: the challenge is to play without the historical reference piece, where the waited directions are showed as the game progresses.<br /><br />There are another two other parameters associated with this - if `zeroPhaseJG` is false they are ignored. | Goalkeeper |
-|**zeroPhaseSequ**| Sequence to follow if the parameter above is true; the sequence should to keep the same pattern adopted until now (zero for left, one for center and two for right) and it is recommended to give a deterministic sequence. | Goalkeeper |
-|**zeroPhasePlays**|| Goalkeeper |
-|**menus**|| Application |
+|**zeroPhaseSequ**| Sequence to follow if the parameter `zeroPhaseJG` is true; the sequence should to keep the same pattern adopted until now (zero for left, one for center and two for right) and it is recommended to give a deterministic sequence. | Goalkeeper |
+|**zeroPhasePlays**| If the parameter `zeroPhaseJG` is true, it represents the number of plays to complete the game phase. | Goalkeeper |
+|**menus**| It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. It is possible to change the entry title in the menu, respecting the max size for the field (about 30 or 35 characters), and the order in the menu, using the `sequMenu` parameter (if zero, the entry wil not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game in the programming code. It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. It is possible to change the entry title in the menu, respecting the max size for the field (about 30 or 35 characters), and the order in the menu, using the `sequMenu` parameter (if zero, the entry will not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game inside the programming code. In the example below, the application will just to show the entries "Warming-up without time" and "Goalkeeper".| Application |
 
 
 An example of file specification:
@@ -94,10 +94,10 @@ An example of file specification:
      "zeroPhasePlays":"8",
      "menus":[
          {"game":"1","title":"Aquecimento",                 "sequMenu":"1"},
-         {"game":"2","title":"Jogo do Goleiro",             "sequMenu":"3"},
+         {"game":"2","title":"Jogo do Goleiro",             "sequMenu":"2"},
          {"game":"3","title":"Memória Declarativa",         "sequMenu":"0"},
-         {"game":"4","title":"Aquecimento contra o relógio","sequMenu":"2"},
-         {"game":"5","title":"Jogo da Memória",             "sequMenu":"4"}
+         {"game":"4","title":"Aquecimento contra o relógio","sequMenu":"0"},
+         {"game":"5","title":"Jogo da Memória",             "sequMenu":"0"}
          ]
     }
 ```
