@@ -50,9 +50,9 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**animationTypeJG**| Accepted values are `long`, `short` or `none`; this parameter indicates the kind of visual and sonore animation that should be executed when the player win or lost the move; respectively, with duration time 2s, 1s or 0s (without animation). It can be different in each game phase.| Goalkeeper |
 |**animationTypeOthers**| The same as above, but reference only the other games but no Goalkeeper Game.| Warming-up with or without time, Memory Game |
 |**scoreboard**| Accepted values are `true` or `false`; `true` implies to the application to display the counter; if `false` the game will not show the score.| Goalkeeper, Warming-up with or without time, Memory Game |
-|**playsToRelax**|| Goalkeeper, Warming-up without time, Memory Game |
-|**zeroPhaseJG**|| Goalkeeper |
-|**zeroPhaseSequ**|| Goalkeeper |
+|**playsToRelax**| Indicates the number of plays when the application should give a break; the propose of this parameter is to give a relax time for the player when the number of plays is high enough to tire the gamer and/or the researcher. This parameter can be changed for each game phase - if zero, the game do not stop. | Goalkeeper, Warming-up without time, Memory Game |
+|**zeroPhaseJG**| Accepted values are `true` or `false`; `true` indicates to the application to execute the phase zero for the Goalkeeper Game: the challenge is to play without the historical reference piece, where the waited directions are showed as the game progresses.<br /><br />There are another two other parameters associated with this - if `zeroPhaseJG` is false they are ignored. | Goalkeeper |
+|**zeroPhaseSequ**| Sequence to follow if the parameter above is true; the sequence should to keep the same pattern adopted until now (zero for left, one for center and two for right) and it is recommended to give a deterministic sequence. | Goalkeeper |
 |**zeroPhasePlays**|| Goalkeeper |
 |**menus**|| Application |
 
