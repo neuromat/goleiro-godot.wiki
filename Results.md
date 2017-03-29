@@ -36,7 +36,7 @@ Plays_JG_grupo1-v1_NOTE-HP_170130_182828_440.csv
 
 ##        
 ## Content
-Each results file begins with a header. Only the Memory Game has two headers: one that shows a header for the first part of the game (memorization step) and another for the second part (third phase of Goalkeeper game).
+Each results file begins with a header. Only the Memory Game has two titles: one that shows a header for the first part of the game (memorization step) and another for the second part (third phase of Goalkeeper game).
 
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:
     
