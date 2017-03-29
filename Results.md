@@ -69,8 +69,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
 | **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
-| **timeUntilAnyKey** | Time, in seconds, since the panel "strike any key to continue" until the player, or the experimenter, click a key.| Memory Game |
-| **timeUntilShowAgain** | Time, in seconds, since the screen after "any key to continue" appear (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again", to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
+| **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
+| **timeUntilShowAgain** | Time, in seconds, since the screen after "press any key to continue" appears (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again" to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
 
 An example of result file content:
 
