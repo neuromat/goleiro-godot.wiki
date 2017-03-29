@@ -11,8 +11,7 @@ If there is Internet connection, the generated files are sended from `user://` t
 
 ##          
 ## File name
-The name is composed in a manner to avoid duplicates and lost results. The general format is:
-   
+The name is composed in a manner to avoid duplicates and lost results. The general format is:  
 
 **Plays_ \<gameAbbrev\> _ \<gameID\> _ \<localMachineName\> _ \<YYMMDD\> _ \<HHMMSS\> _ \<randomNumber\>.csv**
     
@@ -45,8 +44,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
 | **phase** | Indicates the game phase; games with just one phase, or the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
-| **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed.| All |
-| **relaxTime** || All |
+| **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed. Includes relaxTime if exist.| All |
+| **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
 | **playerMachine** || All |
 | **YYMMDD** || All |
 | **HHMMSS** || All |
@@ -60,10 +59,10 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | ----- | ----- | ----- |
 | The subsequent fields<br /> are showed in one record,<br />representing each play |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
-| **optionChosen** |What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
-| **correct** | It is a redundancy to permit a rapid visualization of hits and errors - true or false.| All |
-| **movementTime** | Time since the player is invited to play until he effectively plays. | All |
-| **decisionTime** | Time when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. In other cases, the decision and movement time are equivalent. | All |
+| **optionChosen** | What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
+| **correct** | It is a redundancy to permit a rapid preview of hits and errors - TRUE or false, in a different case to facilitate the visualization.| All |
+| **movementTime** | Time, in seconds, since the player is invited to play until he effectively plays. For example, since the direction images appear until the player decide for one of them. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | All |
+| **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 
 An example of result file content:
 
