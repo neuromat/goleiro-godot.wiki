@@ -47,13 +47,14 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**mdLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Memory Game |
 |**mdReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to follow the tree defined in the `states` parameter, generating a path option - considering the proportion declared on the tree, when the context points to a probabilistic direction. | Memory Game |
 |**mdSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Memory Game |
-|**animationTypeJG**|| Goalkeeper |
-|**animationTypeOthers**|| Warming-up with or without time, Memory Game |
-|**scoreboard**|| Goalkeeper, Warming-up with or without time, Memory Game |
+|**animationTypeJG**| Accepted values are `long`, `short` or `none`; this parameter indicates the kind of visual and sonore animation that should be executed when the player win or lost the move; respectively, with duration time 2s, 1s or 0s (without animation). It can be different in each game phase.| Goalkeeper |
+|**animationTypeOthers**| The same as above, but reference only the other games but no Goalkeeper Game.| Warming-up with or without time, Memory Game |
+|**scoreboard**| Accepted values are `true` or `false`; `true` implies to the application to display the counter; if `false` the game will not show the score.| Goalkeeper, Warming-up with or without time, Memory Game |
 |**playsToRelax**|| Goalkeeper, Warming-up without time, Memory Game |
 |**zeroPhaseJG**|| Goalkeeper |
 |**zeroPhaseSequ**|| Goalkeeper |
 |**zeroPhasePlays**|| Goalkeeper |
+|**menus**|| Application |
 
 
 An example of file specification:
@@ -83,7 +84,21 @@ An example of file specification:
      "bmMinHits": "2", 
      "mdLimitPlays": "4", 
      "mdReadSequ": "false",
-     "mdSequ":"0021"
+     "mdSequ":"0021",
+     "animationTypeJG":"short",
+     "animationTypeOthers":"short",
+     "scoreboard":"true",
+     "playsToRelax":"0",
+     "zeroPhaseJG":"true",
+     "zeroPhaseSequ":"102",
+     "zeroPhasePlays":"8",
+     "menus":[
+         {"game":"1","title":"Aquecimento",                 "sequMenu":"1"},
+         {"game":"2","title":"Jogo do Goleiro",             "sequMenu":"3"},
+         {"game":"3","title":"Memória Declarativa",         "sequMenu":"0"},
+         {"game":"4","title":"Aquecimento contra o relógio","sequMenu":"2"},
+         {"game":"5","title":"Jogo da Memória",             "sequMenu":"4"}
+         ]
     }
 ```
 
