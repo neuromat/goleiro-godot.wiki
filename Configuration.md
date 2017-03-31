@@ -33,7 +33,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**id**|Name that identifies the characteristics of the game phase; if one parameter it is changed after to start an experiment its better to create a new team with a new id to avoid to compare different situations at the same experiment. | Goalkeeper |
 |**level**| Number that identifies the game's phase: it is a number from 0 to the total number of the game phases, usually 3, then, this parameter could be 0, 1 or 2. |
 |**limitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Goalkeeper |
-|**choices**| Number of choices that the player has playing the game; for now the game is prepared to accept three choices: to defend the goal at left, center and at right. | Goalkeeper |
+|**choices**| Number of choices that the player has playing the game; for now the game is prepared to accept three choices: to defend the goal at left, center or at right. | Goalkeeper |
 |**depth**| Corresponds to the tree height: the number of connections in the largest path between the root and a node | Goalkeeper |
 |**limitValue**| Obsolet | Goalkeeper |
 |**readSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter and, this sequence should follow the `tree`; `false` indicates to the application to follow the tree defined in the `tree` parameter, generating a direction for the batter, considering the proportion declared on the tree, when the context points to a probabilistic direction. | Goalkeeper |
