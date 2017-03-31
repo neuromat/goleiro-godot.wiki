@@ -101,5 +101,13 @@ An example of file specification:
          ]
     }
 ```
+   
+   
+   
+**The difference between a sequence generated manually or programmatically in trees with probabilistic contexts:** 
+    
+**manually**: it is possible to construct a minimal and patterned sequence that obeys the tree and its proportionality, but can not be considered as randomic - on the next game play, the batter will kick on the same directions;
+    
+**programmatically**: it is a randomic sequence at each game - it is not possible to determine previously what will be the direction chosen by the batter; the code works to obey the tree, but, this can require many moves until settle the tree' proportionality and it is more difficult to recognize a pattern in the sequence.
 
 ##      
