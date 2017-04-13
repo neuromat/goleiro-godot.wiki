@@ -43,6 +43,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
+| **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
 | **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
@@ -68,6 +69,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | --- | --- | --- |
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
+| **minHits** | Minimum number of plays that the goalkeeper should hit to avance for the next step. | Warm-up |
+| --- | --- | --- |
 | **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
 | **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
 | **timeUntilShowAgain** | Time, in seconds, since the screen after "press any key to continue" appears (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again" to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
@@ -75,6 +78,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content:
 
 ```
+sequExecutada: 012012012012
 experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
 Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,1,0,n,2,false,34.57645
 Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,2,1,n,2,false,3.9953
@@ -97,6 +101,7 @@ experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS
 Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,1,7.990772,10.86316
 Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,2,20.6462,12.39337
 Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,3,5.382034,2.004227
+sequExecutada: 2210221
 experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
 Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,1,2,n,2,TRUE,3.612953
 Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,2,2,n,2,TRUE,0.6633911
