@@ -43,6 +43,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
+| **tree** | The context tree defined for the game; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
 | **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
 | **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
@@ -60,6 +61,10 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **successRate** | Percentage of hits between the 10 last plays. | All |
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence by the application. | All |
 | **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button.| All |
+| **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the game phase; zero implies no stop. | All |
+| **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
+| **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
+| **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
@@ -78,6 +83,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content:
 
 ```
+tree: 0;0;1 | 1;0;0 | 2;1;0
 sequExecutada: 012012012012
 experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
 Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,1,0,n,2,false,34.57645
