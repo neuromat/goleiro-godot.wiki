@@ -62,6 +62,9 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence by the application. | All |
 | **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button.| All |
 | **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the game phase; zero implies no stop. | All |
+|**showHistory**| Indicates if the history board should or not to be showed during the phase; defined by the experimenter in the configuration file. | Goalkeeper |
+|**sendMarkersToEEG**| Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
+|**researchGroup**| Shows the research group name defined in the configuration file. | All Games |
 | **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
 | **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
 | **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
@@ -80,42 +83,45 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
 | **timeUntilShowAgain** | Time, in seconds, since the screen after "press any key to continue" appears (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again" to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
 
-An example of result file content:
+
+<br />
+An example of result file content (the sample texts are fictitious): 
 
 ```
 tree: 0;0;1 | 1;0;0 | 2;1;0
 sequExecutada: 012012012012
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,1,0,n,2,false,34.57645
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,2,1,n,2,false,3.9953
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,3,2,n,2,TRUE,0.5890045
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,4,0,n,0,TRUE,0.6146393
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,5,1,n,1,TRUE,0.8483734
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,6,2,n,2,TRUE,3.173767
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,7,0,n,0,TRUE,0.569458
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,8,1,n,1,TRUE,1.867004
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,9,2,n,2,TRUE,1.04541
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,10,0,n,0,TRUE,0.9842377
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,11,1,n,1,TRUE,0.9562531
-Araguaia,JG,grupo1-v1,ph1,101.8276,0,HP-HP,170329,154905,907,P557788,12,10,1,readTree,OK,12,2,n,2,TRUE,0.4927826
- ```
-
-Another example, for the Memory Game results:
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,sendMarkersToEEG,researchGroup,scoreboard,finalScoreboard,animationType,move,waitedResult,ehRandom,optionChosen,correct,movementTime
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,1,0,n,2,false,3.086006
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,2,1,n,1,TRUE,0.6221313
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,3,2,n,2,TRUE,0.6471443
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,4,0,n,0,TRUE,0.5472336
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,5,1,n,1,TRUE,0.6967354
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,6,2,n,2,TRUE,0.2985954
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,7,0,n,0,TRUE,0.07447815
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,8,1,n,1,TRUE,0.02468872
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,9,2,n,2,TRUE,0.4979782
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,10,0,n,0,TRUE,0.5726547
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,11,1,n,1,TRUE,0.6720963
+Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,12,2,n,2,TRUE,4.033676
 
 ```
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,try,timeUntilAnyKey,timeUntilShowAgain
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,1,7.990772,10.86316
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,2,20.6462,12.39337
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,OK,3,5.382034,2.004227
-sequExecutada: 2210221
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,playLimit,totalCorrect,successRate,gameMode,status,move,waitedResult,ehRandom,optionChosen,correct,movementTime
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,1,2,n,2,TRUE,3.612953
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,2,2,n,2,TRUE,0.6633911
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,3,1,n,1,TRUE,1.03437
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,4,0,n,0,TRUE,1.000122
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,5,2,n,2,TRUE,0.9014359
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,6,2,n,2,TRUE,0.4537964
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170329,175337,067,P1234,12,7,0.7,readTree,INTERRUPTED BY USER,7,1,n,1,TRUE,3.512337
+
+Another example, for the Memory Game results (also fictitious):
+
+```
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,scoreboard,finalScoreboard,animationType,try,timeUntilAnyKey,timeUntilShowAgain
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,1,7.990772,10.86316
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,2,20.6462,12.39337
+Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,3,5.382034,2.004227
+sequExecutada: 202020
+experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,scoreboard,finalScoreboard,animationType,move,waitedResult,ehRandom,optionChosen,correct,movementTime
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,1,2,n,2,TRUE,1.687325
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,2,0,n,0,TRUE,0.2427521
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,3,2,n,2,TRUE,2.375172
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,4,0,n,0,TRUE,1.48724
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,5,2,n,2,TRUE,2.591595
+Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,6,0,n,0,TRUE,0.3023682
+
 ```
 
 ##      
