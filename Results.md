@@ -43,26 +43,26 @@ Below, a table listing all possible parameters, his meaning and the games where 
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
-| **tree** | The context tree defined for the game; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
+| **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
 | **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
 | **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
-| **phase** | Indicates the game phase; games with just one phase, or the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
+| **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
 | **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
 | **playerMachine** | Name of a local machine where the player is playing. | All |
 | **YYMMDD** | Year, month and day when the player finished the game phase. | All |
 | **HHMMSS** | Hour, minute and seconds when the player finished the game phase. | All |
 | **random** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
-| **playerAlias** | Nickname informed by the player and, in another cell, localMachineName_date_time_randomNumber contained in the file name associated with this result. <br />For example:<br />clair de lune NOTE-HP_170130_182828_440 | All |
+| **playerAlias** | Nickname informed by the player at the beginning of the game. | All |
 | **limitPlays** | Parameter `limitPlays` from the configuration file. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
 | **successRate** | Percentage of hits between the 10 last plays. | All |
-| **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSequence: application consider the parameter `sequ` - a proposed sequence;<br />ReadTree: application consider the given `tree` parameter to generate a sequence by the application. | All |
-| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button.| All |
-| **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the game phase; zero implies no stop. | All |
-|**showHistory**| Indicates if the history board should or not to be showed during the phase; defined by the experimenter in the configuration file. | Goalkeeper |
+| **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSEQUENCE: application consider the parameter `sequ` - a proposed sequence that should follow the `tree`;<br />readTREE: application consider the given `tree` parameter to generate a sequence inside the program. | All |
+| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button. In the Memory Game there is also an explanation indicating where the game was interrupted: ph0, for memorization phase, or, ph1 for the game.<br /><br />Note: if a game is interrupted using the ESC key, results are not saved for the current phase - ESC key is an emergency button, and should be avoided.| All |
+| **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the current game phase; zero implies no stop. | All |
+|**showHistory**| Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
 |**sendMarkersToEEG**| Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
 |**researchGroup**| Shows the research group name defined in the configuration file. | All Games |
 | **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
