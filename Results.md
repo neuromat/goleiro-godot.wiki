@@ -45,10 +45,10 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | --------- | ------- | ---- |
 | **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
 | **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
-| **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration. | All |
+| **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration and defined in the configuration file. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
-| **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
+| **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on until ph8 (arbitrary). | All |
 | **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
 | **playerMachine** | Name of a local machine where the player is playing. | All |
