@@ -49,12 +49,12 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
 | **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on. | All |
-| **gameTime** | Total time of a game session, in seconds; starts when the game start and ends when the screen to advance is showed. Includes relaxTime if exist.| All |
+| **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
 | **playerMachine** | Name of a local machine where the player is playing. | All |
-| **YYMMDD** | Year, month and day when the player finished the game phase. | All |
-| **HHMMSS** | Hour, minute and seconds when the player finished the game phase. | All |
-| **random** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
+| **gameDate** | Year, month and day when the player finished the game phase. | All |
+| **gameTime** | Hour, minute and seconds when the player finished the game phase. | All |
+| **gameRandom** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
 | **playerAlias** | Nickname informed by the player at the beginning of the game. | All |
 | **limitPlays** | Parameter `limitPlays` from the configuration file. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
