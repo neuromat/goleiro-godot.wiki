@@ -62,22 +62,31 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSEQUENCE: application consider the parameter `sequ` - a proposed sequence that should follow the `tree`;<br />readTREE: application consider the given `tree` parameter to generate a sequence inside the program. | All |
 | **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button. In the Memory Game there is also an explanation indicating where the game was interrupted: ph0, for memorization phase, or, ph1 for the game.<br /><br />Note: if a game is interrupted using the ESC key, results are not saved for the current phase - ESC key is an emergency button, and should be avoided.| All |
 | **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the current game phase; zero implies no stop. | All |
-|**showHistory**| Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
-|**sendMarkersToEEG**| Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
-|**researchGroup**| Shows the research group name defined in the configuration file. | All Games |
 | **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
 | **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
 | **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
+| **showHistory**| Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
+| **sendMarkersToEEG**| Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
+| **researchGroup**| Shows the research group name defined in the configuration file. | All Games |
+| **showPlayPauseButton** | Shows if the game modules showed the play/pause button to activate a non-programmed pause. | All |
+
+| **initialPauseTime** | @ | All |
+| **numOtherPauses** |  | All |
+| **otherPausesTime** |  | All |
+
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
 | **optionChosen** | What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **correct** | It is a redundancy to permit a rapid preview of hits and errors - TRUE or false, in a different case to facilitate the visualization.| All |
 | **movementTime** | Time, in seconds, since the player is invited to play until he effectively plays. For example, since the direction images appear until the player decide for one of them. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | All |
+| **pauseTime** | | All |
 | --- | --- | --- |
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
 | **minHits** | Minimum number of plays that the goalkeeper should hit to avance for the next step. | Warm-up |
+| **bmMinHitsInSequence** | Minimum number of plays in sequence that the goalkeeper should hit to avance for the next step. | Warm-up |
+| **bmMaxPlays** | Maximum number of plays for the goalkeeper hit plays in sequence. | Warm-up |
 | --- | --- | --- |
 | **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
 | **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
