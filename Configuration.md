@@ -16,7 +16,7 @@ Each directory correspond to a team, named in a convenient way by the institutio
 
 This directories are represented in the application by dynamic buttons showed up in the "Team Selection": the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes when the application is running will only be recognized in the next start. 
 
-They are so the integration with the Neuroscience Experiments System (NES) - an open-source tool being developed by CEPID NeuroMat that aims to assist neuroscience research laboratories in routine procedures for data collection. NES supports the reproducibility of experiments, enables comparison of data across studies, and keeps data provenance. In addition, it promotes standardized formats for experiments and analyses reporting. See more at http://neuromat.numec.prp.usp.br/pt-br/nes
+They are integrated with the Neuroscience Experiments System (NES) - an open-source tool being developed by CEPID NeuroMat that aims to assist neuroscience research laboratories in routine procedures for data collection. NES supports the reproducibility of experiments, enables comparison of data across studies, and keeps data provenance. In addition, it promotes standardized formats for experiments and analyses reporting. See more at http://neuromat.numec.prp.usp.br/pt-br/nes
 
 ##                
 ## Specification for each team
@@ -67,58 +67,57 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of file specification:
 
 ```
-    {"id": "grupo1-v2",
-     "level": "0",
-     "limitPlays": "40",
-     "choices": "3",
-     "depth": "2",
-     "limitValue": "80",
-     "readSequ": "false",
-     "sequ": "2210221200102210221200102212001022102210",
-     "sequR":"nnnYnnnYnnnYnnnYnnnYnnnYnnnYnnnYnnnYnnnY",
-     "tree": [
-              { "00": [ 0, 1, 0] },
-              { "10": [ 0, 0, 1] },
-              { "20": [ 1, 0, 0] },
-              {  "1": [.7, 0,.3] },
-              { "02": [ 0, 0, 1] },
-              { "12": [ 1, 0, 0] },
-              { "22": [ 0, 1, 0] },
-             ],
-     "bmLimitPlays": "5",
-     "bmSequ": "012",
-     "bmReadSequ": "false",
-     "bmMinHits": "2", 
-     "mdLimitPlays": "4", 
-     "mdReadSequ": "false",
-     "mdSequ":"0021",
-     "animationTypeJG":"short",
-     "animationTypeOthers":"short",
-     "scoreboard":"true",
-     "finalScoreboard":"long",
-     "playsToRelax":"0",
-     "showHistory":"true",
-     "sendMarkersToEEG":"false",
-     "researchGroup":"AMPARO",
-     "zeroPhaseJG":"true",
-     "zeroPhaseSequ":"102",
-     "zeroPhasePlays":"8",
-     "menus":[
-         {"game":"1","title":"Aquecimento",                 "sequMenu":"1"},
-         {"game":"2","title":"Jogo do Goleiro",             "sequMenu":"2"},
-         {"game":"3","title":"Memória Declarativa",         "sequMenu":"0"},
-         {"game":"4","title":"Aquecimento contra o relógio","sequMenu":"0"},
-         {"game":"5","title":"Jogo da Memória",             "sequMenu":"0"}
-         ]
-    }
+{"id":"grupo1-v1",
+ "limitPlays":"12",
+ "choices":"3",
+ "depth":"1",
+ "limitValue":"80",
+ "readSequ":"false",
+ "sequ": "201",
+ "sequR":"nnn",
+ "states":[
+    {"path":"0","probEvent0":"0","probEvent1":"1"},
+    {"path":"1","probEvent0":"0","probEvent1":"0"},
+    {"path":"2","probEvent0":"1","probEvent1":"0"}
+    ],
+ "bmSequ":"0201",
+ "bmLimitPlays":"8",
+ "bmReadSequ":"false",
+ "bmMinHits":"0",
+ "bmMinHitsInSequence":"5",
+ "bmMaxPlays":"15",
+ "mdSequ":"0021",
+ "mdLimitPlays":"4", 
+ "mdReadSequ":"false",
+ "animationTypeJG":"short",
+ "animationTypeOthers":"long",
+ "scoreboard":"true",
+ "researchGroup":"ANDROID",
+ "finalScoreboard":"long",
+ "playsToRelax":"4",
+ "showHistory":"true",
+ "sendMarkersToEEG":"false", 
+ "zeroPhaseJG":"true",
+ "zeroPhaseSequ":"102",
+ "zeroPhasePlays":"8",
+ "showPlayPauseButton":"true",
+ "menus":[
+    {"game":"1","title":"Aquecimento",                 "sequMenu":"1"},
+    {"game":"2","title":"Jogo do Goleiro",             "sequMenu":"2"},
+    {"game":"3","title":"Memória Declarativa",         "sequMenu":"0"},
+    {"game":"4","title":"Aquecimento contra o relógio","sequMenu":"0"},
+    {"game":"5","title":"Jogo da Memória",             "sequMenu":"3"}
+    ]
+}
+
 ```
    
    
    
 **The difference between a sequence generated manually or programmatically in trees with probabilistic contexts:** 
     
-**manually**: it is possible to construct a minimal and patterned sequence that obeys the tree and its proportionality, but can not be considered as randomic - on the next game play, the batter will kick on the same directions;
+**manually**: it is possible to construct a patterned sequence that obeys the tree and its proportionality, but can not be considered as randomic - on the next game play, the kicker will shoot on the same directions; usually, the statisticians execute a tree until to find a block with `limitPlays` moves that obeys the proportion considering an appropriate distance for the required probability error margin.
     
-**programmatically**: it is a randomic sequence at each game - it is not possible to determine previously what will be the direction chosen by the batter; the code works to obey the tree, but, this can require many moves until settle the tree' proportionality and it is more difficult to recognize a pattern in the sequence.
+**programmatically**: it is a randomic sequence at each game - it is not possible to determine previously what will be the direction chosen by the kicker; the code works to obey the tree, but, this can require many moves until settle the tree' proportionality and it is more difficult to recognize a pattern in the sequence.
 
 ##      
