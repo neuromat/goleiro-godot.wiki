@@ -65,11 +65,10 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
 | **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
 | **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
-| **showHistory**| Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
-| **sendMarkersToEEG**| Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
-| **researchGroup**| Shows the research group name defined in the configuration file. | All Games |
+| **showHistory** | Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
+| **sendMarkersToEEG** | Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
+| **researchGroup** | Shows the research group name defined in the configuration file. | All Games |
 | **showPlayPauseButton** | Shows if the game modules showed the play/pause button to activate a non-programmed pause. | All |
-
 | **initialPauseTime** | @ | All |
 | **numOtherPauses** |  | All |
 | **otherPausesTime** |  | All |
@@ -97,40 +96,94 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content (the sample texts are fictitious): 
 
 ```
-tree: 0;0;1 | 1;0;0 | 2;1;0
-sequExecutada: 012012012012
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,sendMarkersToEEG,researchGroup,scoreboard,finalScoreboard,animationType,move,waitedResult,ehRandom,optionChosen,correct,movementTime
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,1,0,n,2,false,3.086006
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,2,1,n,1,TRUE,0.6221313
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,3,2,n,2,TRUE,0.6471443
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,4,0,n,0,TRUE,0.5472336
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,5,1,n,1,TRUE,0.6967354
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,6,2,n,2,TRUE,0.2985954
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,7,0,n,0,TRUE,0.07447815
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,8,1,n,1,TRUE,0.02468872
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,9,2,n,2,TRUE,0.4979782
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,10,0,n,0,TRUE,0.5726547
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,11,1,n,1,TRUE,0.6720963
-Araguaia,JG,grupo1-v1,ph1,73.15348,0,HP-HP,170626,195513,065,P557788,12,11,1,readTree,OK,0,False,False,AMPARO,True,short,short,12,2,n,2,TRUE,4.033676
+experimentGroup,Araguaia
+game,JG
+playID,grupo1-v3
+phase,3
+sessionTime,49.035000
+relaxTime,0.000000
+initialPauseTime,5.601654
+numOtherPauses,0
+otherPausesTime,0.000000
+playerMachine,NeuroMat-JogoDoGoleiro-noteDELL
+gameDate,171011
+gameTime,153336
+gameRandom,752
+playerAlias,josi
+limitPlays,10
+totalCorrect,7
+successRate,0.7
+gameMode,readTree
+status,OK
+playsToRelax,0
+scoreboard,True
+finalScoreboard,long
+animationType,none
+showHistory,True
+sendMarkersToEEG,False
+researchGroup,TESTES
+tree, 00;0;0 | 10;0;0 | 20;.3;.7 | 01;0;0 | 11;0;0 | 21;.3;.7 | 2;.3;.7
+sequExecutada,2102102102
+move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime
+1,2,n,2,TRUE,6.431030,0.000000
+2,1,Y,0,false,2.445007,0.000000
+3,0,Y,2,false,0.917938,0.000000
+4,2,n,0,false,0.680847,0.000000
+5,1,Y,1,TRUE,0.415726,0.000000
+6,0,Y,0,TRUE,0.764206,0.000000
+7,2,n,2,TRUE,0.016632,0.000000
+8,1,Y,1,TRUE,1.092789,0.000000
+9,0,Y,0,TRUE,1.881775,0.000000
+10,2,n,2,TRUE,0.250061,0.000000
 
 ```
 
 Another example, for the Memory Game results (also fictitious):
 
 ```
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,scoreboard,finalScoreboard,animationType,try,timeUntilAnyKey,timeUntilShowAgain
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,1,7.990772,10.86316
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,2,20.6462,12.39337
-Araguaia,JM,grupo1-v1,ph0,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,OK,0,False,True,short,short,3,5.382034,2.004227
-sequExecutada: 202020
-experimentGroup,game,playID,phase,gameTime,relaxTime,playerMachine,YYMMDD,HHMMSS,random,playerAlias,limitPlays,totalCorrect,successRate,gameMode,status,playsToRelax,showHistory,scoreboard,finalScoreboard,animationType,move,waitedResult,ehRandom,optionChosen,correct,movementTime
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,1,2,n,2,TRUE,1.687325
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,2,0,n,0,TRUE,0.2427521
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,3,2,n,2,TRUE,2.375172
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,4,0,n,0,TRUE,1.48724
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,5,2,n,2,TRUE,2.591595
-Araguaia,JM,grupo1-v1,ph1,45.57476,0,HP-HP,170629,190219,901,P1234,12,6,0.6,readTree,INTERRUPTED BY USER,0,False,True,short,short,6,0,n,0,TRUE,0.3023682
-
+experimentGroup,Araguaia
+game,JM
+playID,grupo1-v1
+phase,0
+sessionTime,94.482390
+relaxTime,7.816895
+initialPauseTime,4.328033
+numOtherPauses,0
+otherPausesTime,0.000000
+playerMachine,NeuroMat-JogoDoGoleiro-noteDELL
+gameDate,171011
+gameTime,153550
+gameRandom,154
+playerAlias,josi
+limitPlays,12
+totalCorrect,12
+successRate,0.9
+gameMode,readTree
+status,OK
+playsToRelax,4
+scoreboard,True
+finalScoreboard,long
+animationType,long
+showHistory,True
+sendMarkersToEEG,False
+researchGroup,TESTES
+sequExecutada,022002200220
+try,timeUntilAnyKey,timeUntilShowAgain
+1,13.619840,2.496155
+move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime
+1,0,n,0,TRUE,7.359161,0.000000
+2,2,n,2,TRUE,0.200836,0.000000
+3,2,n,2,TRUE,0.548340,0.000000
+4,0,n,0,TRUE,0.730499,0.000000
+5,0,n,2,false,1.015839,0.000000
+6,0,n,0,TRUE,0.614594,0.000000
+7,2,n,2,TRUE,0.531677,0.000000
+8,2,n,2,TRUE,0.998810,0.000000
+9,0,n,0,TRUE,1.080048,0.000000
+10,0,n,0,TRUE,1.913330,0.000000
+11,2,n,2,TRUE,0.415833,0.000000
+12,2,n,2,TRUE,0.543823,0.000000
+13,0,n,0,TRUE,2.777740,0.000000
 ```
 
 ##      
