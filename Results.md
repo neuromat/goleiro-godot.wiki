@@ -69,17 +69,16 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **sendMarkersToEEG** | Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
 | **researchGroup** | Shows the research group name defined in the configuration file. | All Games |
 | **showPlayPauseButton** | Shows if the game modules showed the play/pause button to activate a non-programmed pause. | All |
-| **initialPauseTime** | @ | All |
-| **numOtherPauses** |  | All |
-| **otherPausesTime** |  | All |
-
+| **initialPauseTime** | Time, in seconds, for the period, on the first play, where the player receives instructions or analyzes the screen, before actually starting to play. | All |
+| **numOtherPauses** | Number of times that the Pause button was activated. | All |
+| **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial time). | All |
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
 | **optionChosen** | What the player played. <br />Possible values - goalkeeper defends the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **correct** | It is a redundancy to permit a rapid preview of hits and errors - TRUE or false, in a different case to facilitate the visualization.| All |
 | **movementTime** | Time, in seconds, since the player is invited to play until he effectively plays. For example, since the direction images appear until the player decide for one of them. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | All |
-| **pauseTime** | | All |
+| **pauseTime** | For each move, indicates the time, in seconds, spended in pause - the player or the experimenter decided, for some reason, stop the game in this move. | All |
 | --- | --- | --- |
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
