@@ -51,7 +51,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on until ph8 (arbitrary). | All |
 | **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
-| **playerMachine** | Name of a local machine where the player is playing. | All |
+| **playerMachine** | Name of a local machine where the player is playing.<br /><br />Special environment cases:<br />a) WebGL: it is not possible to collect the machine name, then, will be WEBGL by default<br />b) Android: identifierID comes in MD5, easily broken, then, was added a new layer using SHA512 to preserve the user identity | All |
 | **gameDate** | Year, month and day when the player finished the game phase. | All |
 | **gameTime** | Hour, minute and seconds when the player finished the game phase. | All |
 | **gameRandom** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
