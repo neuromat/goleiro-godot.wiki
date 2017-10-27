@@ -60,8 +60,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
 | **successRate** | Percentage of hits between the 10 last plays. | All |
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSEQUENCE: application consider the parameter `sequ` - a proposed sequence that should follow the `tree`;<br />readTREE: application consider the given `tree` parameter to generate a sequence inside the program. | All |
-| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK: the game was played until the end;<br />INTERRUPTED BY USER: the game was interrupted using the Exit button. In the Memory Game there is also an explanation indicating where the game was interrupted: ph0, for memorization phase, or, ph1 for the game.<br /><br />Note: if a game is interrupted using the ESC key, results are not saved for the current phase - ESC key is an emergency button, and should be avoided.| All |
-| **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the current game phase; zero implies no stop. | All |
+| **status** | Informs how the game has finished.<br /><br />Possible values:<br />OK (1): the game was played until the end;<br />INTERRUPTED BY USER (2): the game was interrupted using the Exit button. In the Memory Game there is also an explanation indicating where the game was interrupted: ph0, for memorization phase (3), or, ph1, for the game (4).<br /><br />Note: if a game is interrupted using the ESC key, results are not saved for the current phase - ESC key is an emergency button, and should be avoided.| All |
+| **playsToRelax** | Number of moves configured by the experimenter to determine a stop to relax (coffee break) in the current game phase; it is a programmed pause; zero implies no stop. | All |
 | **scoreboard** | Type of scoreboard to display during the moves of a game phase; defined by the experimenter in the configuration file. | All |
 | **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
 | **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
@@ -95,46 +95,50 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content (the sample texts are fictitious): 
 
 ```
-experimentGroup,Araguaia
+experimentGroup,Centopeia
 game,JG
-playID,grupo1-v3
-phase,3
-sessionTime,49.035000
+playID,grupo2-v2
+phase,2
+choices,3
+showPlayPauseButton,True
+sessionTime,346.355000
 relaxTime,0.000000
-initialPauseTime,5.601654
+initialPauseTime,0.000000
 numOtherPauses,0
 otherPausesTime,0.000000
 playerMachine,NeuroMat-JogoDoGoleiro-noteDELL
-gameDate,171011
-gameTime,153336
-gameRandom,752
-playerAlias,josi
-limitPlays,10
-totalCorrect,7
-successRate,0.7
+gameDate,171026
+gameTime,141023
+gameRandom,418
+playerAlias,Marina
+limitPlays,40
+totalCorrect,35
+successRate,1.0
 gameMode,readTree
 status,OK
 playsToRelax,0
 scoreboard,True
 finalScoreboard,long
-animationType,none
+animationType,short
 showHistory,True
 sendMarkersToEEG,False
-researchGroup,TESTES
-tree, 00;0;0 | 10;0;0 | 20;.3;.7 | 01;0;0 | 11;0;0 | 21;.3;.7 | 2;.3;.7
-sequExecutada,2102102102
+researchGroup,TESTE
+tree, 0;0;0 | 1;.7;0 | 02;0;0 | 12;0;0 | 022;0;1 | 122;0;0 | 222;0;1
+sequExecutada,2210221022102210221022102210221022102210
 move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime
-1,2,n,2,TRUE,6.431030,0.000000
-2,1,Y,0,false,2.445007,0.000000
-3,0,Y,2,false,0.917938,0.000000
-4,2,n,0,false,0.680847,0.000000
-5,1,Y,1,TRUE,0.415726,0.000000
-6,0,Y,0,TRUE,0.764206,0.000000
-7,2,n,2,TRUE,0.016632,0.000000
-8,1,Y,1,TRUE,1.092789,0.000000
-9,0,Y,0,TRUE,1.881775,0.000000
-10,2,n,2,TRUE,0.250061,0.000000
-
+1,2,n,2,TRUE,8.044006,0.000000
+2,2,n,1,false,6.588013,0.000000
+3,1,n,1,TRUE,2.588013,0.000000
+4,0,Y,0,TRUE,3.007996,0.000000
+5,2,n,0,false,1.139008,0.000000
+6,2,n,0,false,11.750980,0.000000
+7,1,n,1,TRUE,4.825012,0.000000
+8,0,Y,0,TRUE,1.394958,0.000000
+9,2,n,2,TRUE,1.698975,0.000000
+10,2,n,2,TRUE,1.143982,0.000000
+11,1,n,1,TRUE,10.362000,0.000000
+12,0,Y,0,TRUE,1.613953,0.000000
+[...]
 ```
 
 Another example, for the Memory Game results (also fictitious):
@@ -144,45 +148,43 @@ experimentGroup,Araguaia
 game,JM
 playID,grupo1-v1
 phase,0
-sessionTime,94.482390
-relaxTime,7.816895
-initialPauseTime,4.328033
-numOtherPauses,0
-otherPausesTime,0.000000
-playerMachine,NeuroMat-JogoDoGoleiro-noteDELL
-gameDate,171011
-gameTime,153550
-gameRandom,154
-playerAlias,josi
+choices,3
+showPlayPauseButton,True
+sessionTime,77.915370
+relaxTime,0.000000
+initialPauseTime,6.279686
+numOtherPauses,2
+otherPausesTime,5.714905
+playerMachine,WEBGL
+gameDate,171027
+gameTime,123831
+gameRandom,482
+playerAlias,neurotest
 limitPlays,12
-totalCorrect,12
-successRate,0.9
+totalCorrect,8
+successRate,0.8
 gameMode,readTree
-status,OK
-playsToRelax,4
+status,INTERRUPTED BY USER (ph1)
+playsToRelax,0
 scoreboard,True
 finalScoreboard,long
-animationType,long
+animationType,short
 showHistory,True
 sendMarkersToEEG,False
-researchGroup,TESTES
-sequExecutada,022002200220
+researchGroup,WEB
+sequExecutada,20112011
 try,timeUntilAnyKey,timeUntilShowAgain
-1,13.619840,2.496155
+1,16.474740,3.016129
+2,4.663292,2.232376
 move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime
-1,0,n,0,TRUE,7.359161,0.000000
-2,2,n,2,TRUE,0.200836,0.000000
-3,2,n,2,TRUE,0.548340,0.000000
-4,0,n,0,TRUE,0.730499,0.000000
-5,0,n,2,false,1.015839,0.000000
-6,0,n,0,TRUE,0.614594,0.000000
-7,2,n,2,TRUE,0.531677,0.000000
-8,2,n,2,TRUE,0.998810,0.000000
-9,0,n,0,TRUE,1.080048,0.000000
-10,0,n,0,TRUE,1.913330,0.000000
-11,2,n,2,TRUE,0.415833,0.000000
-12,2,n,2,TRUE,0.543823,0.000000
-13,0,n,0,TRUE,2.777740,0.000000
+1,2,n,2,TRUE,10.660770,0.000000
+2,0,n,0,TRUE,1.366959,0.000000
+3,1,n,1,TRUE,0.015396,0.000000
+4,1,n,1,TRUE,1.049194,0.000000
+5,2,n,2,TRUE,3.263855,5.714905
+6,0,n,0,TRUE,1.817978,0.000000
+7,1,n,1,TRUE,0.200714,0.000000
+8,1,n,1,TRUE,0.349808,0.000000
 ```
 
 ##      
