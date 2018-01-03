@@ -43,20 +43,23 @@ Below, a table listing all possible parameters, his meaning and the games where 
 
 | **Parameter** | Meaning | Game |
 | --------- | ------- | ---- |
+| **currentLanguage** | The language the player's operating system is running in. | All |
+| **operatingSystem** | Device model and operating system where the Goalkeeper Game is running. | All |
 | **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
 | **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
 | **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration and defined in the configuration file. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
 | **playId** | Parameter `id` from the configuration file. | All |
 | **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on until ph8 (arbitrary). | All |
+| **choices** | Number of direction options in the game played: 2 for left and right, and 3 for left, right and center. | All |
 | **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
 | **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
-| **playerMachine** | Name of a local machine where the player is playing.<br /><br />Special environment cases:<br />a) WebGL: it is not possible to collect the machine name, then, will be WEBGL by default<br />b) Android: identifierID comes in MD5, easily broken, then, was added a new layer using SHA512 to preserve the user identity | All |
+| **playerMachine** | Name of a local machine where the player is playing.<br /><br />Special environment cases:<br />a) WebGL: it is not possible to collect the machine name, then, will be WEBGL by default<br />b) Android and iOS: identifierID comes in MD5, easily broken, then, was added a new layer using SHA512 to preserve the user identity | All |
 | **gameDate** | Year, month and day when the player finished the game phase. | All |
 | **gameTime** | Hour, minute and seconds when the player finished the game phase. | All |
 | **gameRandom** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
 | **playerAlias** | Nickname informed by the player at the beginning of the game. | All |
-| **limitPlays** | Parameter `limitPlays` from the configuration file. | All |
+| **limitPlays** | Parameter `limitPlays` from the configuration file: number of plays defined for the game and phase reported. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
 | **successRate** | Percentage of hits between the 10 last plays. | All |
 | **gameMode** | Method chosen by the experimenter to select the batter directions.<br /><br />Possible values:<br />readSEQUENCE: application consider the parameter `sequ` - a proposed sequence that should follow the `tree`;<br />readTREE: application consider the given `tree` parameter to generate a sequence inside the program. | All |
@@ -66,12 +69,13 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **finalScoreboard** | Type of scoreboard to show when the phase ends; defined by the experimenter in the configuration file. | All |
 | **animationType** | Type of animation, sound and image, to show when the goalkeeper misses or hits the ball; defined by the experimenter in the configuration file. | All |
 | **showHistory** | Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
-| **sendMarkersToEEG** | Indicates if was sended markers to the EEG through the parallel port on this phase. | Goalkeeper|
-| **researchGroup** | Shows the research group name defined in the configuration file. | All Games |
+| **sendMarkersToEEG** | Indicates if was sended markers to the EEG in this game module and, if yes, in what port type. | Goalkeeper|
+| **portEEGserial** | Indicates the COM port if was sended markers to the EEG using serial port. | Goalkeeper|
+| **researchGroup** | Shows the research group name defined in the configuration file. | All |
 | **showPlayPauseButton** | Shows if the game modules showed the play/pause button to activate a non-programmed pause. | All |
 | **initialPauseTime** | Time, in seconds, for the period, on the first play, where the player receives instructions or analyzes the screen, before actually starting to play. | All |
-| **numOtherPauses** | Number of times that the Pause button was activated. | All |
-| **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial time). | All |
+| **numOtherPauses** | Number of times that the Pause button was activated, without consider the initial pause. | All |
+| **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial pause). | All |
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
@@ -121,7 +125,8 @@ scoreboard,True
 finalScoreboard,long
 animationType,short
 showHistory,True
-sendMarkersToEEG,False
+sendMarkersToEEG,Serial
+portEEGserial,COM4
 researchGroup,TESTE
 tree, 0;0;0 | 1;.7;0 | 02;0;0 | 12;0;0 | 022;0;1 | 122;0;0 | 222;0;1
 sequExecutada,2210221022102210221022102210221022102210
@@ -170,7 +175,8 @@ scoreboard,True
 finalScoreboard,long
 animationType,short
 showHistory,True
-sendMarkersToEEG,False
+sendMarkersToEEG,Parallel
+portEEGserial,COM4
 researchGroup,WEB
 sequExecutada,20112011
 try,timeUntilAnyKey,timeUntilShowAgain
