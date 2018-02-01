@@ -45,7 +45,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | --------- | ------- | ---- |
 | **currentLanguage** | The language the player's operating system is running in. | All |
 | **operatingSystem** | Device model and operating system where the Goalkeeper Game is running. | All |
-| **ipAddress** | IP from machine or device where the Goalkeeper Game is running. Depending on the origin of the information, IP can represent a unique IPv4 address, or a NAT address (Network Address Translation) or an Intranet address (private network) or not assigned. Used only for geographical scope - the user privacy is not disrespected. | All |
+| **ipAddress** | IP from machine or device where the Goalkeeper Game is running. Depending on the origin of the information, IP can represent a unique IPv4 address, or a NAT address (Network Address Translation) or an Intranet address (private network) or not to be assigned. Used only for geographical scope - the user privacy is not disrespected. | All |
 | **country** | Two-letter country code in ISO 3166-1 alpha-2 format [ https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Decoding_table ]. If not recognized, returns "XX". | All |
 | **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
 | **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
