@@ -12,7 +12,7 @@ The absolute path is operating system dependent.
 ##               
 ## Teams
 The first configuration files are the directories located at `user://packets/`.  
-Each directory correspond to a team, named in a convenient way by the institution experimenter's sttaff - for example: Araguaia, Bar Sem Lona, Corinthians. It is permitted to create up to eight teams! Each one with 30 characters maximum.
+Each directory correspond to a team, named in a convenient way by the institution experimenter's sttaff - for example: Araguaia, Bar Sem Lona, Corinthians, Consolação. It is permitted to create up to eight teams! Each one with 30 characters maximum.
 
 This directories are represented in the application by dynamic buttons showed up in the "Team Selection": the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes when the application is running will only be recognized in the next start. 
 
