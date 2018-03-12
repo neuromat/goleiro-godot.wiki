@@ -45,6 +45,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | --------- | ------- | ---- |
 | **currentLanguage** | The language the player's operating system is running in. | All |
 | **operatingSystem** | Device model and operating system where the Goalkeeper Game is running. | All |
+| **gameLanguage** | The language selected by the player in game interface. | All |
 | **ipAddress** | IP from machine or device where the Goalkeeper Game is running. Depending on the origin of the information, IP can represent a unique IPv4 address, or a NAT address (Network Address Translation) or not to be assigned. Used only for geographical scope - the user privacy is not disrespected. | All |
 | **country** | Two-letter country code in ISO 3166-1 alpha-2 format [ https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Decoding_table ]. If not recognized, returns "XX". | All |
 | **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
@@ -89,8 +90,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
 | **minHits** | Minimum number of plays that the goalkeeper should hit to avance for the next step. | Warm-up |
-| **bmMinHitsInSequence** | Minimum number of plays in sequence that the goalkeeper should hit to avance for the next step. | Warm-up |
-| **bmMaxPlays** | Maximum number of plays for the goalkeeper hit plays in sequence. | Warm-up |
+| **minHitsInSequence** | Minimum number of plays in sequence that the goalkeeper should hit to avance for the next step. | Warm-up |
+| **maxPlays** | Maximum number of plays for the goalkeeper hit plays in the Warm-up module, option `minHits` or `minHitsInSequence`. | Warm-up |
 | --- | --- | --- |
 | **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
 | **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
@@ -101,6 +102,11 @@ Below, a table listing all possible parameters, his meaning and the games where 
 An example of result file content (the sample texts are fictitious): 
 
 ```
+currentLanguage,Portuguese
+operatingSystem,Inspiron 7460 (Dell Inc.) [Windows 10  (10.0.0) 64bit]
+gameLanguage,en_us
+ipAddress,143.107.45.1
+ipCountry,BR
 experimentGroup,Centopeia
 game,JG
 playID,grupo2-v2
