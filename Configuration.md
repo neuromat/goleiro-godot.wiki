@@ -11,7 +11,7 @@ The absolute path is operating system dependent.
 
 ##               
 ## Teams
-The first configuration files are the directories located at `user://packets/`.  
+The first configuration files are the directories located at `<gameName>_Data/CustomTrees/`.  
 Each directory correspond to a team, named in a convenient way by the institution experimenter's sttaff - for example: Araguaia, Bar Sem Lona, Corinthians, Consolação. It is permitted to create up to twenty teams! Each one with 30 characters maximum.
 
 This directories are represented in the application by dynamic buttons showed up in the "Team Selection": the player selects in which one he wants to play. The directories and configuration files are read at the beginning of application, then, possible changes when the application is running will only be recognized in the next start. 
@@ -20,11 +20,10 @@ They are integrated with the Neuroscience Experiments System (NES) - an open-sou
 
 ##                
 ## Specification for each team
-Inside each directory team, there are configuration files, one for each phase game.
+Inside each directory team, there are configuration files, one for each game phase.
 Each file should has a JSON (JavaScript Object Notation) format and to be constructed considering all rules of this format (see http://www.json.org/).  
 
-The file names are defined by the user - for example: confFile01, confFile02, confFile03.  
-Files in this directory, with no JSON format are ignored.
+The file names has the format: tree1.txt, tree2.txt and so on, until tree8.txt.  
 <br />
 Below, a table listing all possible parameters, his meaning and the games where each parameter is utilized:<br />
 
@@ -40,7 +39,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**sequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence. <br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence.<br /><br />It is recommended that this sequence follow the tree definition.<br />This parameter has a definition for each phase.| Goalkeeper |
 |**sequR**| If the parameter `readSequ` is true, the application will need to know when a move is deterministic or probabilistic, to be able to inform in the results file when one or other occurred. These states are represented by `n` or `Y` respectively. If `readSequ` is false, the application knows, through the `tree`, when the move is random or not.|Goalkeeper |
 |**tree**| Context Tree description: context and probability of the kicker to direct the ball to the left, to the center or to the right. Has a definition for each phase.|  Goalkeeper,<br />Warming-up with or without time,<br />Memory Game |
-|**asymPlays**| Number of plays to hit that defines the asymptote - the correct plays in sequence that shows the player recognized the tree proposed; if the asymptote is reached the player can change phase, without complete `limitPlays` plays. If this parameter is zero, then, the game continues until `limitPlays` regardless the player hits or misses the plays.<br /><br />Note: this parameter has sense in deterministic trees, giving that it is impossible to determine the sequence generated randomly by the game. |Goalkeeper|
+|**minHitsInSequence**| Number of correct plays in sequence that shows the player recognized the tree proposed; if this number of hits is reached, the player can change phase, without complete `limitPlays` plays. If this parameter is zero, then, the game continues until `limitPlays` regardless the player hits or misses the plays.<br /><br />Note: this parameter has sense in deterministic trees, giving that it is impossible to determine the sequence generated randomly by the game. |Goalkeeper|
 |**bmLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Warming-up with or without time |
 |**bmReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter; `false` indicates to the application to generate a random direction for the kicker between the three possibilities (left, center, right). | Warming-up with or without time |
 |**bmSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Warming-up with or without time |
@@ -50,6 +49,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**mdLimitPlays**| Number of plays to complete the game phase; should be planned considering the proposed sequence. | Memory Game |
 |**mdReadSequ**| Accepted values are `true` or `false`; `true` implies that the application should read the sequence informed in the `sequ` parameter and, this sequence should follow the `tree`; `false` indicates to the application to follow the tree defined in the `tree` parameter, generating a direction for the kicker, considering the proportion declared on the tree, when the context points to a probabilistic direction. | Memory Game |
 |**mdSequ**| If the parameter `readSequ` is true, the application will read the sequence declared here, for the correspondent game phase. This sequence should be constructed in a circular manner, ie, when the application reaches the last position and not the total number of plays, it will start from the beggining of the sequence.<br /><br />For example: if the `sequ` is `012` and `limitPlays` is 5, then, the application will consider `01201` as a complete sequence. | Memory Game |
+|**mdMinHitsInSequence**| Number of correct plays in sequence that shows the player memorized the symbols proposed; if this number of hits is reached, the player end the game, without complete `mdLimitPlays` plays. If this parameter is zero, then, the game continues until `mdLimitPlays` regardless the player hits or misses the plays. | Memory Game |
 |**mdMaxPlays**| This parameter indicates the number of maximum tries where the player can reach the goal (hit the sequence of 4 symbols three times in a row), beyond the planned number of plays, defined in `mdLimitPlays` - after that, the gamer receives a "game over" screen. | Memory Game |
 |**animationTypeJG**| Accepted values are `long`, `short` or `none`; this parameter indicates the kind of visual and sonore animation that should be executed when the player win or lost the move; respectively, with duration time 2s, 1s or 0s (without animation). It can be different in each game phase.| Goalkeeper |
 |**animationTypeOthers**| The same as above, but reference only the other games but no Goalkeeper Game.| Warming-up with or without time, Memory Game |
