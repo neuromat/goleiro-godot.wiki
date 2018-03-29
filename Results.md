@@ -136,7 +136,7 @@ animationType,short
 showHistory,True
 sendMarkersToEEG,none
 portEEGserial,COM4
-researchGroup,ANDROID
+researchGroup,TEST
 leftInputKey,LeftControl
 centerInputKey,Space
 rightInputKey,AltGr
