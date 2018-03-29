@@ -79,6 +79,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **initialPauseTime** | Time, in seconds, for the period, on the first play, where the player receives instructions or analyzes the screen, before actually starting to play. | All |
 | **numOtherPauses** | Number of times that the Pause button was activated, without consider the initial pause. | All |
 | **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial pause). | All |
+| **leftInputKey, centerInputKey, rightInputKey** | User defined keys permitted as defense directions, besides arrow keys or mouse. | All |
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
