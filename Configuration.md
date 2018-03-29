@@ -2,6 +2,7 @@
   * [Where they are](#where-they-are)
   * [Teams](#teams)
   * [Specification for each team](#specification-for-each-team)
+  * [Possible KeyCodes for an user defined entries](#keycodes)
   <br />
 
 ##        
@@ -62,7 +63,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**portEEGserial**| Accepted values has the format COMx where x represents the serial port number that communicates the Goalkeeper Game and the EEG. It is necessary to indicate the COM port number because it depends on the installed hardware in a specific environment - could be COM1, COM2, COM3, etc.<br /><br />This parameter is only considered if sendMarkersToEEG is marked as `serial`. | Goalkeeper|
 |**researchGroup**| Name of research group responsible for the experiments in the Goalkeeper Game; should have between 1 and 32 characters (letters, numbers, plus or minus signal, dot, underscore and parentheses). Can be used to isolate a specific experiment. | All Games |
 |**showPlayPauseButton**| Accepted values are `true` or `false`; defines if the game modules should show the play/pause button to activate a non-programmed pause.<br /><br />Inside the game there is a menu to start a game without pause ("Play") or with pause ("Play with pause") to permit to an experimenter explain how the game works - after this initial pause, depending on this parameter, the game puts or not the button play/pause. | All |
-|**leftInputKey, centerInputKey, rightInputKey**| These parameters permit to define another input type, besides arrow keys or mouse, to inform defense direction; the objective is to give mobility for participantes with special requirements; the keys should be indicated considering the KeyCodes listed. | All |
+|**leftInputKey, centerInputKey, rightInputKey**| These parameters permit to define another input type to inform defense directions, besides arrow keys or mouse; the objective is to recognize special keyboards, give mobility for participantes with special requirements or just to offer another entry option; the keys should be filled considering the valid [KeyCodes](#keycodes). | All |
 |**menus**| It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. The entries `game` and `title` are just for reference and should not be changed; the order in the menu can be defined using the `sequMenu` parameter (if zero, the entry wil not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game in the programming code. It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. It is possible to change the entry title in the menu, respecting the max size for the field (about 30 or 35 characters), and the order in the menu, using the `sequMenu` parameter (if zero, the entry will not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game inside the programming code. In the example below, the application will just to show the entries "Warming-up without time" and "Goalkeeper".| Application |
 
 
@@ -125,4 +126,172 @@ An example of file specification:
     
 **programmatically**: it is a randomic sequence at each game - it is not possible to determine previously what will be the direction chosen by the kicker; the code works to obey the context tree, but, this can require many moves until settle the tree' proportionality and it is more difficult to recognize a pattern in the sequence.
 
-##      
+##
+## Keycodes
+List of possible values for the parameters `leftInputKey`, `centerInputKey` or `rightInputKey`
+
+|**Parameter definition**| Meaning |
+| ---------------------- | ------- |
+|**None**| Not assigned (never returned as the result of a keystroke). |
+|**Backspace**| The backspace key. |
+|**Delete**| The forward delete key. |
+|**Tab**| The tab key. |
+|**Clear**| The Clear key. |
+|**Return**| Return key. |
+|**Pause**| Pause on PC machines. |
+|**Escape**| Escape key. |
+|**Space**| Space key. |
+|**Keypad0**| Numeric keypad 0. |
+|**Keypad1**| Numeric keypad 1. |
+|**Keypad2**| Numeric keypad 2. |
+|**Keypad3**| Numeric keypad 3. |
+|**Keypad4**| Numeric keypad 4. |
+|**Keypad5**| Numeric keypad 5. |
+|**Keypad6**| Numeric keypad 6. |
+|**Keypad7**| Numeric keypad 7. |
+|**Keypad8**| Numeric keypad 8. |
+|**Keypad9**| Numeric keypad 9. |
+|**KeypadPeriod**| Numeric keypad '.'. |
+|**KeypadDivide**| Numeric keypad '/'. |
+|**KeypadMultiply**| Numeric keypad '*'. |
+|**KeypadMinus**| Numeric keypad '-'. |
+|**KeypadPlus**| Numeric keypad '+'. |
+|**KeypadEnter**| Numeric keypad enter. |
+|**KeypadEquals**| Numeric keypad '='. |
+|**UpArrow**| Up arrow key. |
+|**DownArrow**| Down arrow key. |
+|**RightArrow**| Right arrow key. |
+|**LeftArrow**| Left arrow key. |
+|**Insert**| Insert key key. |
+|**Home**| Home key. |
+|**End**| End key. |
+|**PageUp**| Page up. |
+|**PageDown**| Page down. |
+|**F1**| F1 function key. |
+|**F2**| F2 function key. |
+|**F3**| F3 function key. |
+|**F4**| F4 function key. |
+|**F5**| F5 function key. |
+|**F6**| F6 function key. |
+|**F7**| F7 function key. |
+|**F8**| F8 function key. |
+|**F9**| F9 function key. |
+|**F10**| F10 function key. |
+|**F11**| F11 function key. |
+|**F12**| F12 function key. |
+|**F13**| F13 function key. |
+|**F14**| F14 function key. |
+|**F15**| F15 function key. |
+|**Alpha0**| The '0' key on the top of the alphanumeric keyboard. |
+|**Alpha1**| The '1' key on the top of the alphanumeric keyboard. |
+|**Alpha2**| The '2' key on the top of the alphanumeric keyboard. |
+|**Alpha3**| The '3' key on the top of the alphanumeric keyboard. |
+|**Alpha4**| The '4' key on the top of the alphanumeric keyboard. |
+|**Alpha5**| The '5' key on the top of the alphanumeric keyboard. |
+|**Alpha6**| The '6' key on the top of the alphanumeric keyboard. |
+|**Alpha7**| The '7' key on the top of the alphanumeric keyboard. |
+|**Alpha8**| The '8' key on the top of the alphanumeric keyboard. |
+|**Alpha9**| The '9' key on the top of the alphanumeric keyboard. |
+|**Exclaim**| Exclamation mark key '!'. |
+|**DoubleQuote**| Double quote key '"'. |
+|**Hash**| Hash key '#'. |
+|**Dollar**| Dollar sign key '$'. |
+|**Ampersand**| Ampersand key '&'. |
+|**Quote**| Quote key '. |
+|**LeftParen**| Left Parenthesis key '('. |
+|**RightParen**| Right Parenthesis key ')'. |
+|**Asterisk**| Asterisk key '*'. |
+|**Plus**| Plus key '+'. |
+|**Comma**| Comma ',' key. |
+|**Minus**| Minus '-' key. |
+|**Period**| Period '.' key. |
+|**Slash**| Slash '/' key. |
+|**Colon**| Colon ':' key. |
+|**Semicolon**| Semicolon ';' key. |
+|**Less**| Less than '<' key. |
+|**Equals**| Equals '=' key. |
+|**Greater**| Greater than '>' key. |
+|**Question**| Question mark '?' key. |
+|**At**| At key '@'. |
+|**LeftBracket**| Left square bracket key '['. |
+|**Backslash**| Backslash key '\'. |
+|**RightBracket**| Right square bracket key ']'. |
+|**Caret**| Caret key '^'. |
+|**Underscore**| Underscore '_' key. |
+|**BackQuote**| Back quote key '`'. |
+|**A**| 'a' key. |
+|**B**| 'b' key. |
+|**C**| 'c' key. |
+|**D**| 'd' key. |
+|**E**| 'e' key. |
+|**F**| 'f' key. |
+|**G**| 'g' key. |
+|**H**| 'h' key. |
+|**I**| 'i' key. |
+|**J**| 'j' key. |
+|**K**| 'k' key. |
+|**L**| 'l' key. |
+|**M**| 'm' key. |
+|**N**| 'n' key. |
+|**O**| 'o' key. |
+|**P**| 'p' key. |
+|**Q**| 'q' key. |
+|**R**| 'r' key. |
+|**S**| 's' key. |
+|**T**| 't' key. |
+|**U**| 'u' key. |
+|**V**| 'v' key. |
+|**W**| 'w' key. |
+|**X**| 'x' key. |
+|**Y**| 'y' key. |
+|**Z**| 'z' key. |
+|**Numlock**| Numlock key. |
+|**CapsLock**| Capslock key. |
+|**ScrollLock**| Scroll lock key. |
+|**RightShift**| Right shift key. |
+|**LeftShift**| Left shift key. |
+|**RightControl**| Right Control key. |
+|**LeftControl**| Left Control key. |
+|**RightAlt**| Right Alt key. |
+|**LeftAlt**| Left Alt key. |
+|**LeftCommand**| Left Command key. |
+|**LeftApple**| Left Command key. |
+|**LeftWindows**| Left Windows key. |
+|**RightCommand**| Right Command key. |
+|**RightApple**| Right Command key. |
+|**RightWindows**| Right Windows key. |
+|**AltGr**| Alt Gr key. |
+|**Help**| Help key. |
+|**Print**| Print key. |
+|**SysReq**| Sys Req key. |
+|**Break**| Break key. |
+|**Menu**| Menu key. |
+|**Mouse0**| The Left (or primary) mouse button. |
+|**Mouse1**| Right mouse button (or secondary mouse button). |
+|**Mouse2**| Middle mouse button (or third button). |
+|**Mouse3**| Additional (fourth) mouse button. |
+|**Mouse4**| Additional (fifth) mouse button. |
+|**Mouse5**| Additional (or sixth) mouse button. |
+|**Mouse6**| Additional (or seventh) mouse button. |
+|**JoystickButton0**| Button 0 on any joystick. |
+|**JoystickButton1**| Button 1 on any joystick. |
+|**JoystickButton2**| Button 2 on any joystick. |
+|**JoystickButton3**| Button 3 on any joystick. |
+|**JoystickButton4**| Button 4 on any joystick. |
+|**JoystickButton5**| Button 5 on any joystick. |
+|**JoystickButton6**| Button 6 on any joystick. |
+|**JoystickButton7**| Button 7 on any joystick. |
+|**JoystickButton8**| Button 8 on any joystick. |
+|**JoystickButton9**| Button 9 on any joystick. |
+|**JoystickButton10**| Button 10 on any joystick. |
+|**JoystickButton11**| Button 11 on any joystick. |
+|**JoystickButton12**| Button 12 on any joystick. |
+|**JoystickButton13**| Button 13 on any joystick. |
+|**JoystickButton14**| Button 14 on any joystick. |
+|**JoystickButton15**| Button 15 on any joystick. |
+|**JoystickButton16**| Button 16 on any joystick. |
+|**JoystickButton17**| Button 17 on any joystick. |
+|**JoystickButton18**| Button 18 on any joystick. |
+|**JoystickButton19**| Button 19 on any joystick. |
+
+    
