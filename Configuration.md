@@ -68,7 +68,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**pausePlayInputKey**| Alternative keyboard key to substitute play/pause button (accessed by mouse); someone (an experimenter) near the player can decide to stop temporarily the game for some reason, using this key as an internal control; the `pausePlayInputKey` should be filled considering the valid [KeyCodes](#keycodes) and should be compatible with the InputKeys above. | All |
 |**attentionPoint**| Accepted values are `true` or `false`; `true` indicates to the application to show a ball in the middle of the screen, to avoid the gamer move his/her eyes (after instructed to keep attention in this point); necessary in exams like EEG.| All |
 |**attentionDiameter**| Size of the ball to show up in the middle screen, if `attentionPoint` activated. "0.0" indicates to the software to keep the default size; negative values decrease the ball size ("-0.5" for example), and, positive values increase the ball size ("1.2" for example). | All |
-|**attentionColorStart, attentionColorCorrect, attentionColorWrong**| Color of the ball at different states: Start) when the play starts and it is waiting for the goalkeeper defense; Correct) if the goalkeeper defends the goal; Wrong) if the goalkeeper not defends. If you want to maintain the same color during all play, it is enough to define the same color for the three states; if you want differentiate when it is the gamer turn or applicattion turn, without inform hit or error, define just 2 colors: one for Start and other for Correct and Wrong. The select colors are valid for all phases.<br><br>There are 2 valid formats:<br><b>name</b>: accepted values are black, blue, clear, cyan, gray, green, grey, magenta, red, white, yellow;<br><b>RGB format</b>: should start with a "#" symbol and be followed by hexadecimal numbers between 00 and FF to indicate, respectively, the amount of red, green and blue required to obtain the desired color. | All |
+|**attentionColorStart, attentionColorCorrect, attentionColorWrong**| Color of the ball at different states: Start) when the play starts and it is waiting for the goalkeeper defense; Correct) if the goalkeeper defends the goal; Wrong) if the goalkeeper not defends. If you want to maintain the same color during all play, it is enough to define the same color for the three states; if you want differentiate when it is the gamer turn or applicattion turn, without inform hit or error, define just 2 colors: one for Start and other for Correct and Wrong. The select colors are valid for all phases.<br><br>There are 2 valid formats to fill this parameters:<br><br><b>name</b>: accepted values are ​red, cyan, blue, darkblue, lightblue, purple, yellow, lime, fuchsia, white, silver, grey, black, orange, brown, maroon, green, olive, navy, teal, aqua, magenta;<br><br><b>RGB format</b>: should start with a "#" symbol and be followed by hexadecimal numbers between 00 and FF to indicate, respectively, the amount of red, green and blue required to obtain the desired color.<br>Examples:<br>​#RGB (becomes RRGGBB)<br>#RRGGBB<br>#RGBA (becomes RRGGBBAA)<br>#RRGGBBAA<br>When not specified alpha (AA) will default to FF (without transparency). Strings that do not begin with '#' will be parsed as literal colors and should to be restricted to the colors informed above. | All |
 |**speedGKAnim**| Animation speed  for the player, the ball and the goalkeeper. "1.0" is the default; bigger values accelerate the animation (1.2 for example), lower values diminish the animation (0.8 for example). Attention! "0.0" it is not a valid entry. | All |
 |**menus**| It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. The entries `game` and `title` are just for reference and should not be changed; the order in the menu can be defined using the `sequMenu` parameter (if zero, the entry wil not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game in the programming code. It is a way to offer a dynamic menu where the researchers can choose what entries they want to show in a given experiment, or not. It is possible to change the entry title in the menu, respecting the max size for the field (about 30 or 35 characters), and the order in the menu, using the `sequMenu` parameter (if zero, the entry will not appear in the menu).<br /><br />The parameter `game`can not be changed because it is the reference to the game inside the programming code. In the example below, the application will just to show the entries "Warming-up without time" and "Goalkeeper".| Application |
 
@@ -77,7 +77,7 @@ An example of file specification:
 
 ```
 {"institution":"NEUROMAT",
- "groupCode":"testeJOSI",
+ "groupCode":"testeNM",
  "id":"araguaia2-v0",
  "limitPlays":"96",
  "choices":"3",
@@ -117,9 +117,9 @@ An example of file specification:
  "rightInputKey":"AltGr",
  "attentionPoint":"true",
  "attentionDiameter":"-0.3",
- "attentionColorStart":"#FFFFFF",
- "attentionColorCorrect":"#0000FF",
- "attentionColorWrong":"#555555",
+ "attentionColorStart":"#FFF",
+ "attentionColorCorrect":"#00F",
+ "attentionColorWrong":"#555",
  "speedGKAnim":"1.2",
  "menus":[
     {"game":"1","title":"Aquecimento",                 "sequMenu":"1"},
