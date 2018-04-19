@@ -45,23 +45,29 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | --------- | ------- | ---- |
 | **currentLanguage** | The language the player's operating system is running in. | All |
 | **operatingSystem** | Device model and operating system where the Goalkeeper Game is running. | All |
-| **gameLanguage** | The language selected by the player in game interface. | All |
 | **ipAddress** | IP from machine or device where the Goalkeeper Game is running. Depending on the origin of the information, IP can represent a unique IPv4 address, or a NAT address (Network Address Translation) or not to be assigned. Used only for geographical scope - the user privacy is not disrespected. | All |
 | **country** | Two-letter country code in ISO 3166-1 alpha-2 format [ https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Decoding_table ]. If not recognized, returns "XX". | All |
-| **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
-| **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
-| **experimentGroup** | Team name, chosen at the beginning of the game; used for NES integration and defined in the configuration file. | All |
+|**institution**| Abbreviated name of the institution responsible by the experiment. It is a field for NES Integration with the Goalkeeper Game.| All |
+| **gameVersion** | The executable version of the game, in the format vYYMMDD, where YY=year, MM=month and DD=day. | All |
+| **gameLanguage** | The language selected by the player in game interface. | All |
 | **game** |Abbreviation to identify the game played:<br />JG for Goalkeeper; AQ for Warming-up; AR for Warming-up with time; JM for the Memory Game | All |
-| **playId** | Parameter `id` from the configuration file. | All |
 | **phase** | Indicates the game phase; games with just one phase, or if the parameter `zeroPhaseJG` is true on the Goalkeeper game, are indicated by ph0 when played; other possibilities are ph1, ph2 and so on until ph8 (arbitrary). | All |
 | **choices** | Number of direction options in the game played: 2 for left and right, and 3 for left, right and center. | All |
-| **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
-| **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
+| **soccerTeam** | Team name, chosen at the beginning of the game; used for NES integration and defined in the configuration file. | All |
+| **groupCode** (old researchGroup) | Shows the research group name defined in the configuration file. | All |
+| **playId** | Parameter `id` from the configuration file. | All |
 | **playerMachine** | Name of a local machine where the player is playing.<br /><br />Special environment cases:<br />a) WebGL: it is not possible to collect the machine name, then, will be WEBGL by default<br />b) Android and iOS: identifierID comes in MD5, easily broken, then, was added a new layer using SHA512 to preserve the user identity | All |
 | **gameDate** | Year, month and day when the player finished the game phase. | All |
 | **gameTime** | Hour, minute and seconds when the player finished the game phase. | All |
 | **gameRandom** | Random integer number between 0 and 999 inclusive, to garantized the unicity of the result lines. | All |
 | **playerAlias** | Nickname informed by the player at the beginning of the game. | All |
+| **sessionTime** | Total time of a game session, in seconds; starts when the game phase start and ends when the screen to advance to the next phase is showed. Includes relaxTime if exist.| All |
+| **relaxTime** | If the `relaxTime` parameter is greater than zero, this column summarizes the total time, in seconds, since the screen to give a break appears until the player strikes the space key to continue the game. It is possible to have more than one relax time - for example, in a phase with 200 plays and relaxTime at each 80 moves.| All, except Warming-up with time |
+| **initialPauseTime** | Time, in seconds, for the period, on the first play, where the player receives instructions or analyzes the screen, before actually starting to play. | All |
+| **numOtherPauses** | Number of times that the Pause button was activated, without consider the initial pause. | All |
+| **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial pause). | All |
+| **tree** | The context tree defined for the current game phase; the contexts are separated by " \| " and each context it is followed by the probability of the batter kick to the left and by the probability of the batter kick to the center of the goal. | Goalkeeper |
+| **sequenceExecuted** | Shown in a string format, represents the directions adopted by the batter to kick on each move: 0 for left, 1 for center, 2 for right. | All |
 | **limitPlays** | Parameter `limitPlays` from the configuration file: number of plays defined for the game and phase reported. | All |
 | **totalCorrect** | Hits reached by the player until the limit `limitPlays`, or above `limitPlays` if exist the minHits restriction, or below `limitPlays` if the game was interrupted. | All |
 | **successRate** | Percentage of hits between the 10 last plays. | All |
@@ -74,12 +80,14 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **showHistory** | Indicates if the history board should or not to be showed during the current phase; defined by the experimenter in the configuration file. | Goalkeeper |
 | **sendMarkersToEEG** | Indicates if was sended markers to the EEG in this game module and, if yes, in what port type. | Goalkeeper|
 | **portEEGserial** | Indicates the COM port if was sended markers to the EEG using serial port. | Goalkeeper|
-| **researchGroup** | Shows the research group name defined in the configuration file. | All |
 | **showPlayPauseButton** | Shows if the game modules showed the play/pause button to activate a non-programmed pause. | All |
-| **initialPauseTime** | Time, in seconds, for the period, on the first play, where the player receives instructions or analyzes the screen, before actually starting to play. | All |
-| **numOtherPauses** | Number of times that the Pause button was activated, without consider the initial pause. | All |
-| **otherPausesTime** | Time, in seconds, that indicates the pause period during the number of times stayed activated (without consider the initial pause). | All |
+| **pausePlayInputKey** | User defined key as a keyboard alternative for the button PlayPause. | All |
 | **leftInputKey, centerInputKey, rightInputKey** | User defined keys permitted as defense directions, besides arrow keys or mouse; it is not recorded what key the player used. | All |
+| **attentionPoint** | Indicates if the application showed up a ball in the middle of the screen, to avoid the gamer moved his/her eyes (after instructed to keep attention in this point); necessary in exams like EEG.| All |
+| **attentionDiameter** | Size of the ball showed up in the middle screen, if `attentionPoint` activated. "0.0" indicates to the software to keep the default size; negative values decrease the ball size ("-0.5" for example), and, positive values increase the ball size ("1.2" for example). | All |
+| **attentionColorStart, attentionColorCorrect, attentionColorWrong**| Color of the ball at different states: Start) when the play starts and it is waiting for the goalkeeper defense; Correct) if the goalkeeper defends the goal; Wrong) if the goalkeeper not defends.  | All |
+| **speedGKAnim** | Animation speed for the player, the ball and the goalkeeper. "1.0" is the default; bigger values accelerate the animation (1.2 for example), lower values diminish the animation (0.8 for example). | All |
+| **keyboardMarkers** | From 1 until 10, presents the time, in seconds, since the game module started (AQ,AR, JG or JM) until the marker was pressed, indicating some condition defined by the experimenters. | All |
 | **move** | Sequencial number to serialize the moves in order. | All |
 | **waitedResult** | What the player is expected to play. <br />Possible values - batter send the ball in this direction:<br />0: left<br />1: center<br />2: right| All |
 | **ehRandom** | Indicates if a move was deterministic (n) or probabilistic (Y). | All |
@@ -87,6 +95,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **correct** | It is a redundancy to permit a rapid preview of hits and errors - TRUE or false, in a different case to facilitate the visualization.| All |
 | **movementTime** | Time, in seconds, since the player is invited to play until he effectively plays. For example, since the direction images appear until the player decide for one of them. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | All |
 | **pauseTime** | For each move, indicates the time, in seconds, spended in pause - the player or the experimenter decided, for some reason, stop the game in this move. | All |
+| **timeRunning** | Time, in seconds, since the game module started until the play finishes; it is for reference for the keyboardMarkers. | All |
 | --- | --- | --- |
 | **decisionTime** | Time, in seconds, when the player stays thinking about what will be his next move. This normally occurs when the game keeps a warning like "press a key to continue" to permit that the player to be prepared to the next action. When the player press a key begins the movement time and finish when the player selects a defense direction. This time does not count the `relaxTime`, if it exists, because it is not a time due to the player, but a time decided by the experimenter. | Warming-up with time |
 | --- | --- | --- |
