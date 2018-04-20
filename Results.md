@@ -103,6 +103,7 @@ Below, a table listing all possible parameters, his meaning and the games where 
 | **minHitsInSequence** | Minimum number of plays in sequence that the goalkeeper should hit to avance for the next step. | Warm-up |
 | **maxPlays** | Maximum number of plays for the goalkeeper hit plays in the Warm-up module, option `minHits` or `minHitsInSequence`. | Warm-up |
 | --- | --- | --- |
+| **sequJMGiven** | Symbols sequence of four defense directions, given to the player to memorize. | Memory Game |
 | **try** | To indicate the tries to memorize the sequence in the first step of Memory Game; in the last try the player selected the "Play" button not the "Show Again" button, with an slightly imprecise header, but convenient to permit analyses about this process.| Memory Game |
 | **timeUntilAnyKey** | Time, in seconds, since the message "press any key to continue" appears, until the player, or the experimenter, click a key.| Memory Game |
 | **timeUntilShowAgain** | Time, in seconds, since the screen after "press any key to continue" appears (in the memorization process of the Memory Game), until the player, or the experimenter, decide to click on the "Show Directions Again" to go back to display the symbols, or, in the last try, until the "Play" button is pressed. | Memory Game |
@@ -114,28 +115,36 @@ An example of result file content (the sample texts are fictitious):
 ```
 currentLanguage,Portuguese
 operatingSystem,Inspiron 7460 (Dell Inc.) [Windows 10  (10.0.0) 64bit]
-gameLanguage,pt_br
 ipAddress,143.107.45.1
 ipCountry,BR
-experimentGroup,Araguaia
+gameVersion,v180419
+gameLanguage,pt_br
+institution,NEUROMAT
+soccerTeam,Araguaia
 game,AQ
 playID,grupo1-v1
 phase,0
 choices,3
 showPlayPauseButton,True
-sessionTime,53.531980
+pausePlayInputKey,Q
+sessionTime,68.344130
 relaxTime,0.000000
 initialPauseTime,0.000000
 numOtherPauses,0
 otherPausesTime,0.000000
+attentionPoint,False
+attentionDiameter,0.8
+attentionColorStart,#FFF
+attentionColorCorrect,#00F
+attentionColorWrong,#333
 playerMachine,NeuroMat-JogoDoGoleiro-noteDELL
-gameDate,180329
-gameTime,185345
-gameRandom,852
-playerAlias,neuroTeste
+gameDate,180420
+gameTime,140052
+gameRandom,919
+playerAlias,testeX
 limitPlays,12
-totalCorrect,9
-successRate,0.8
+totalCorrect,5
+successRate,0.5
 gameMode,readTree
 status,OK
 playsToRelax,0
@@ -145,25 +154,33 @@ animationType,short
 showHistory,True
 sendMarkersToEEG,none
 portEEGserial,COM4
-researchGroup,TEST
+groupCode,testeNM
 leftInputKey,LeftControl
 centerInputKey,Space
 rightInputKey,AltGr
+speedGKAnim,1.1
+keyboardMarker1,2.474817
+keyboardMarker2,19.381970
+keyboardMarker3,0.000000
+keyboardMarker4,0.000000
+keyboardMarker5,0.000000
+keyboardMarker6,0.000000
+keyboardMarker7,0.000000
+keyboardMarker8,0.000000
+keyboardMarker9,0.000000
+keyboardMarker0,0.000000
 minHits,0
-minHitsInSequence,6
-maxPlays,20
-sequExecuted,12100112212
-move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime
-1,1,n,1,TRUE,1.716459,0.000000
-2,2,n,2,TRUE,0.563744,0.000000
-3,1,n,1,TRUE,0.691452,0.000000
-4,0,n,1,false,0.930317,0.000000
-5,0,n,0,TRUE,1.065388,0.000000
-6,1,n,1,TRUE,0.687126,0.000000
-7,1,n,1,TRUE,0.793602,0.000000
-8,2,n,2,TRUE,0.460468,0.000000
-9,2,n,2,TRUE,0.482185,0.000000
-10,1,n,1,TRUE,0.635361,0.000000
+minHitsInSequence,4
+maxPlays,48
+sequExecuted,2212110
+move,waitedResult,ehRandom,optionChosen,correct,movementTime,pauseTime,timeRunning
+1,2,n,2,TRUE,4.163925,0.000000,4.169090
+2,2,n,1,false,1.591190,0.000000,10.096540
+3,1,n,0,false,0.969261,0.000000,15.363400
+4,2,n,2,TRUE,1.636181,0.000000,20.817560
+5,1,n,1,TRUE,0.618916,0.000000,25.776790
+6,1,n,1,TRUE,0.856663,0.000000,30.520890
+7,0,n,0,TRUE,0.885967,0.000000,35.295440
 ```
 
 ##      
