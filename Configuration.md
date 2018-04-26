@@ -64,8 +64,8 @@ Below, a table listing all possible parameters, his meaning and the games where 
 |**portEEGserial**| Accepted values has the format COMx where x represents the serial port number that communicates the Goalkeeper Game and the EEG. It is necessary to indicate the COM port number because it depends on the installed hardware in a specific environment - could be COM1, COM2, COM3, etc.<br /><br />This parameter is only considered if sendMarkersToEEG is marked as `serial`. | Goalkeeper|
 |**groupCode** (old researchGroup)| Name of research group responsible for the experiments in the Goalkeeper Game; should have between 1 and 32 characters (letters, numbers, plus or minus signal, dot, underscore and parentheses). Can be used to isolate a specific experiment. It is a field for NES Integration with the Goalkeeper Game.| All Games |
 |**showPlayPauseButton**| Accepted values are `true` or `false`; defines if the game modules should show the play/pause button to activate a non-programmed pause.<br /><br />Inside the game there is a menu to start a game without pause ("Play") or with pause ("Play with pause") to permit to an experimenter explain how the game works - after this initial pause, depending on this parameter, the game puts or not the button play/pause. | All |
-|**pausePlayInputKey**| Alternative keyboard key to substitute play/pause button (accessed by mouse); someone (an experimenter) near the player can decide to stop temporarily the game for some reason, using this key as an internal control; the `pausePlayInputKey` should be filled considering the valid [KeyCodes](#keycodes) and should be compatible with the InputKeys above. | All |
-|**leftInputKey, centerInputKey, rightInputKey**| These parameters permit to define another input type to inform defense directions, besides arrow keys or mouse; the objective is to recognize special keyboards, give mobility for participantes with special requirements or just to offer another entry option; the keys should be filled considering the valid [KeyCodes](#keycodes) and should not be repeated; the parameter `showPlayPauseButton` should be `true` to this key to work: the code will change the play/pause buttons, in a way the experimenter can see the current state. | All |
+|**pausePlayInputKey**| Alternative keyboard key to substitute play/pause button (accessed by mouse); someone (an experimenter) near the player can decide to stop temporarily the game for some reason, using this key as an internal control; the `pausePlayInputKey` should be filled considering the valid [KeyCodes](#keycodes) and should be compatible with the InputKeys above; the parameter `showPlayPauseButton` should be `true` to this key to work: the code will change the play/pause buttons, in a way the experimenter can see the current state. | All |
+|**leftInputKey, centerInputKey, rightInputKey**| These parameters permit to define another input type to inform defense directions, besides arrow keys or mouse; the objective is to recognize special keyboards, give mobility for participantes with special requirements or just to offer another entry option; the keys should be filled considering the valid [KeyCodes](#keycodes) and should not be repeated; it is recommended that the selected keys be tested before start the experiment, to avoid conflicts with the operating system. | All |
 |**attentionPoint**| Accepted values are `true` or `false`; `true` indicates to the application to show a ball in the middle of the screen, to avoid the gamer move his/her eyes (after instructed to keep attention in this point); necessary in exams like EEG.| All |
 |**attentionDiameter**| Size of the ball to show up in the middle screen, if `attentionPoint` activated. "0.0" indicates to the software to keep the default size; negative values decrease the ball size ("-0.5" for example), and, positive values increase the ball size ("1.2" for example). | All |
 |**attentionColorStart, attentionColorCorrect, attentionColorWrong**| Color of the ball at different states: Start) when the play starts and it is waiting for the goalkeeper defense; Correct) if the goalkeeper defends the goal; Wrong) if the goalkeeper not defends. If you want to maintain the same color during all play, it is enough to define the same color for the three states; if you want differentiate when it is the gamer turn or applicattion turn, without inform hit or error, define just 2 colors: one for Start and other for Correct and Wrong. The select colors are valid for all phases.<br><br>There are 2 valid formats to fill this parameters:<br><br><b>name</b>: accepted values are ​red, cyan, blue, darkblue, lightblue, purple, yellow, lime, fuchsia, white, silver, grey, black, orange, brown, maroon, green, olive, navy, teal, aqua, magenta;<br><br><b>RGB format</b>: should start with a "#" symbol and be followed by hexadecimal numbers between 00 and FF to indicate, respectively, the amount of red, green and blue required to obtain the desired color.<br>Examples:<br>​#RGB (becomes RRGGBB)<br>#RRGGBB<br>#RGBA (becomes RRGGBBAA)<br>#RRGGBBAA<br>When not specified alpha (AA) will default to FF (without transparency). Strings that do not begin with '#' will be parsed as literal colors and should to be restricted to the colors informed above. | All |
@@ -150,7 +150,6 @@ List of possible values for the parameters `leftInputKey`, `centerInputKey`, `ri
 |**Delete**| The forward delete key |
 |**Tab**| The tab key |
 |**Clear**| The Clear key |
-|**Return**| Return key |
 |**Pause**| Pause on PC machines |
 |**Escape**| Escape key |
 |**Space**| Space key |
@@ -258,9 +257,6 @@ List of possible values for the parameters `leftInputKey`, `centerInputKey`, `ri
 |**X**| 'x' key |
 |**Y**| 'y' key |
 |**Z**| 'z' key |
-|**Numlock**| Numlock key |
-|**CapsLock**| Capslock key |
-|**ScrollLock**| Scroll lock key |
 |**RightShift**| Right shift key |
 |**LeftShift**| Left shift key |
 |**RightControl**| Right Control key |
@@ -274,37 +270,7 @@ List of possible values for the parameters `leftInputKey`, `centerInputKey`, `ri
 |**RightApple**| Right Command key |
 |**RightWindows**| Right Windows key |
 |**AltGr**| Alt Gr key |
-|**Help**| Help key |
-|**Print**| Print key |
-|**SysReq**| Sys Req key |
 |**Break**| Break key |
 |**Menu**| Menu key |
-|**Mouse0**| The Left (or primary) mouse button |
-|**Mouse1**| Right mouse button (or secondary mouse button) |
-|**Mouse2**| Middle mouse button (or third button) |
-|**Mouse3**| Additional (fourth) mouse button |
-|**Mouse4**| Additional (fifth) mouse button |
-|**Mouse5**| Additional (or sixth) mouse button |
-|**Mouse6**| Additional (or seventh) mouse button |
-|**JoystickButton0**| Button 0 on any joystick |
-|**JoystickButton1**| Button 1 on any joystick |
-|**JoystickButton2**| Button 2 on any joystick |
-|**JoystickButton3**| Button 3 on any joystick |
-|**JoystickButton4**| Button 4 on any joystick |
-|**JoystickButton5**| Button 5 on any joystick |
-|**JoystickButton6**| Button 6 on any joystick |
-|**JoystickButton7**| Button 7 on any joystick |
-|**JoystickButton8**| Button 8 on any joystick |
-|**JoystickButton9**| Button 9 on any joystick |
-|**JoystickButton10**| Button 10 on any joystick |
-|**JoystickButton11**| Button 11 on any joystick |
-|**JoystickButton12**| Button 12 on any joystick |
-|**JoystickButton13**| Button 13 on any joystick |
-|**JoystickButton14**| Button 14 on any joystick |
-|**JoystickButton15**| Button 15 on any joystick |
-|**JoystickButton16**| Button 16 on any joystick |
-|**JoystickButton17**| Button 17 on any joystick |
-|**JoystickButton18**| Button 18 on any joystick |
-|**JoystickButton19**| Button 19 on any joystick |
 
     
