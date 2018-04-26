@@ -151,7 +151,6 @@ List of possible values for the parameters `leftInputKey`, `centerInputKey`, `ri
 |**Tab**| The tab key |
 |**Clear**| The Clear key |
 |**Pause**| Pause on PC machines |
-|**Escape**| Escape key |
 |**Space**| Space key |
 |**Keypad0**| Numeric keypad 0 |
 |**Keypad1**| Numeric keypad 1 |
